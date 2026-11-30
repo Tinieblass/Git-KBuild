@@ -45,3 +45,14 @@ Butterflies parte da familia LineageOS/CLO e ten unha variante MIUI/HOS propia. 
 4. Unha vez recibidos, comparar commits e DTS/DTBO/configuración fóra da rama estable; só integrar cambios non eléctricos despois dunha revisión de compatibilidade e validación de compilación.
 
 Non se fixo compilación nin proba no teléfono. Este documento só rexistra evidencia e condicións de avance.
+
+
+## Actualización da investigación e da compilación — 30/11/2026
+
+- Na rama `lineage-mocca`, o último commit anterior ao 15/11 observado é [`abd144b185f864e4892adadc9fcdd585fe8e0b0e`](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/commit/abd144b185f864e4892adadc9fcdd585fe8e0b0e), do 14/11/2026 ás 14:12 UTC. É o mellor candidato temporal dispoñible, **non** evidencia de que ese fose o commit co que se xerou o ZIP MIUI/HOS publicado o 15/11.
+- Ese snapshot non trae `arch/arm64/configs/vendor/xiaomi`, nin DTS de alioth baixo `arch/arm64/boot/dts/vendor/qcom`, nin `drivers/kernelsu`. O `kona_defconfig` revisado tampouco activa configuración Xiaomi/alioth. Non se pode substituír a fonte do workflow actual cun cambio simple de URL/SHA: antes hai que adaptar e verificar configuración alioth, device tree, KSU e empaquetado.
+- O run equivocado [#68](https://github.com/Tinieblass/Git-KBuild/actions/runs/46463723078) usaba `Sayemx18/kernel_xiaomi_sm8250` commit `4d8105023e3d1474323f4118abc3b4ce6485070d` (10/09, `Raikiri-V1.7`) e quedou **cancelado**. Non xerou artefactos nin release.
+- O commit [`60f44b6`](https://github.com/Tinieblass/Git-KBuild/commit/60f44b608a6f693c16acccdeb04434889ab307f2), na rama `Flash-Kernel`, corrixe unicamente as dúas continuacións de liña do `curl` de noroiSU. O run asociado cancelouse ao detectar que non usaba a base MIUI pedida.
+- Non se alterou a base do kernel, DTS/DTBO nin ningún límite eléctrico. BN61 -6K segue reservada; non hai perfil nin artefacto -6K.
+
+**Estado:** fonte e rama MIUI identificadas; commit exacto do ZIP, compatibilidade da source co builder de alioth e migración verificable aínda pendentes. Non iniciar outra compilación ata validar eses elementos.
