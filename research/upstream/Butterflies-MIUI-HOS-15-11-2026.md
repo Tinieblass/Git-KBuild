@@ -80,3 +80,14 @@ Preparouse localmente unha copia do ZIP MIUI -5K achegado polo usuario e engadiu
 - Verificouse a integridade do ZIP, unicamente unha copia do APK, igualdade byte por byte dos 18 membros de entrada e igualdade dos hashes do Image e do DTBO 5K.
 - É un empaquetado local do binario Butterflies do 15/11, non unha recompilación nin unha actualización do kernel. Non se publicou release nin se fixo flash.
 - O workflow de empaquetado da rama xa copia o APK ao ZIP normal e ao ZIP 5K e verifica o seu hash (`flash-kernel-package.yml`, pasos de empaquetado/verificación). O build #68 non chegou a ese empaquetado porque a source Raikiri estaba equivocada.
+
+
+## Contexto das imaxes de Telegram e conversas asociadas — 30/11/2026
+
+- Na galería de Dreamweaver, a tarxeta/imaxe do 17/09 identifica o kernel qti-kinoue64 para alioth/aliothin e separa sunflower (AOSP/CLO) de orchid (MIUI/HOS). As capturas de sistema de agosto e novembro amosan a versión 4.19.325-kinoue64 e GCC 17/Eva; serven para identificar a familia e o toolchain, pero non conteñen comandos de compilación nin o SHA completo da source. O post de índice enlaza as notas, o changelog, as canles MIUI/AOSP e o repositorio actual.
+- A captura do builder compartida no yapping place o 21/11 mostra o repositorio antigo `rezadinosaurus/butterflies_xiaomi_sm8250`, `lineage-latte`, `vendor/alioth_defconfig` e `master` como rama de KSU. Lida xunto coa conversa posterior, non se debe copiar como configuración actual: o 22/11 a imaxe e os comentarios confirman que ese repositorio quedara arquivado o 07/10; despois Reza enlaza o repositorio novo e aclara que `lineage-latte` é AOSP/CLO, `lineage-mocca` MIUI/HOS e `lineage-base` admite GCC e Clang.
+- A conversa das notas de compilación recomenda `lineage-mocca` para MIUI/HOS e explica o sufixo `-5k` no nome do ZIP. Iso describe o fluxo e o selector do empaquetado; non demostra por si só que o snapshot do 15/11 se poida compilar co builder alioth de Flash-Kernel.
+- A revisión visual inclúe as cinco imaxes de Dreamweaver e as dúas capturas do yapping place que resolven a selección de repo/rama. Outras imaxes multimedia non relacionadas co kernel non se usaron como evidencia.
+- Comprobación adicional: o hash de versión que aparece no `Image` achegado, `g8ceb7724ea48`, devolve “No commit found” na API de commits do repositorio novo; a busca global de commits tampouco devolve coincidencias. Polo tanto, a imaxe do ZIP identifica o build, pero non permite reconstruír o commit nin a source exacta tras a reescritura da rama.
+
+**Conclusión:** as capturas e as conversas concordan coa rama MIUI correcta (`lineage-mocca`) e coa source nova, mais tamén explican por que o formulario antigo non serve como receita. Sen recuperar o commit/hash correspondente ao binario e a súa configuración de build alioth, non hai actualización compilable que se poida verificar con seguridade.
