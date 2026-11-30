@@ -69,3 +69,14 @@ Ficheiro achegado: butterflies-orchid_MIUI-HOS_15-11-5k.zip.
 - A abreviatura g8ceb7724ea48 non resolve como commit accesible no repo público actual. O candidato pre-15/11 abd144b185f864e4892adadc9fcdd585fe8e0b0e segue sen ser autenticado como source do binario; a reescritura da rama fai que o HEAD presente tampouco reproduza o artefacto.
 - O workflow de Flash-Kernel xa prevé descargar e verificar o APK noroiSU do release 2026.11.26-191506 (SHA-256 44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff) como manager opcional. O APK é userspace; non engade nin substitúe o driver KernelSU no kernel. O run #68 que o incluía cancelouse antes de xerar artefactos porque usaba a base Raikiri.
 - Non se tocou o payload eléctrico J3S, o DTBO, nin o ZIP achegado. Non se fixo flash nin se publicou release. Non se pode afirmar unha recompilación actualizada de Butterflies ata recuperar e validar a source exacta, a configuración MIUI/alioth e o toolchain correspondente.
+
+
+## ZIP de comprobación con noroiSU, 30/11/2026
+
+Preparouse localmente unha copia do ZIP MIUI -5K achegado polo usuario e engadiuse na raíz o APK oficial noroiSU 2026.11.26. O APK é opcional e non se executa nin se instala desde AnyKernel; a instalación no teléfono non foi probada.
+
+- O SHA-256 do APK (`44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff`) coincide co publicado no release oficial.
+- O SHA-256 da copia resultante é `6d01b10695957e82ed628f13a4090579d7d6ded6c7ccab96ca068eac04c492f5`.
+- Verificouse a integridade do ZIP, unicamente unha copia do APK, igualdade byte por byte dos 18 membros de entrada e igualdade dos hashes do Image e do DTBO 5K.
+- É un empaquetado local do binario Butterflies do 15/11, non unha recompilación nin unha actualización do kernel. Non se publicou release nin se fixo flash.
+- O workflow de empaquetado da rama xa copia o APK ao ZIP normal e ao ZIP 5K e verifica o seu hash (`flash-kernel-package.yml`, pasos de empaquetado/verificación). O build #68 non chegou a ese empaquetado porque a source Raikiri estaba equivocada.
