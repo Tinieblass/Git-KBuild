@@ -41,6 +41,9 @@ jobs:
           set -euo pipefail
           cd raw
           sha256sum -c SHA256SUMS.txt
+          test -s noroiSU_2026.11.26_33878-release.apk
+          echo '44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff  noroiSU_2026.11.26_33878-release.apk' | sha256sum --check --status
+          grep -qF 'noroiSU 2026.11.26 APK' BUILD-REPORT.md
           test -s Image.gz
           test -s dtbo.img
           test -s dtbo-j3s.img
@@ -96,6 +99,7 @@ jobs:
           # shellcheck disable=SC2016
           set -euo pipefail
           cp raw/Image.gz anykernel/Image.gz
+          cp "raw/noroiSU_2026.11.26_33878-release.apk" anykernel/"noroiSU_2026.11.26_33878-release.apk"
           cp raw/dtbo.img anykernel/dtbo.img
           BUILD_DATE="$(date -u +%Y%m%d)"
           STOCK_ZIP="FlashKernel${BUILD_DATE}.zip"
@@ -272,4 +276,7 @@ jobs:
             exit 1
           fi
           unzip -l "$ZIP" | grep -E 'anykernel.sh|tools/ak3-core.sh|tools/magiskboot|Image.gz|dtbo.img|META-INF/com/google/android/update-binary|LICENSE'
+          for archive in "$ZIP" "$FIVEK_ZIP"; do
+            unzip -p "$archive" "noroiSU_2026.11.26_33878-release.apk" | sha256sum | grep -q '^44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff '
+          done
           sha256sum "$ZIP" "$FIVEK_ZIP"

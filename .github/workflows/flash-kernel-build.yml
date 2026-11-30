@@ -410,7 +410,12 @@ jobs:
           cp "$BOOT/dts/vendor/qcom/kona.dtb" "$BOOT/dts/vendor/qcom/kona-v2.dtb" "$BOOT/dts/vendor/qcom/kona-v2.1.dtb" "$GITHUB_WORKSPACE/flash-kernel-output/"
           cp "$GITHUB_WORKSPACE/config-report.txt" "$GITHUB_WORKSPACE/flash-kernel-output/"
           cp "$GITHUB_WORKSPACE/research/battery/BN61-Gen4-Assessment.md" "$GITHUB_WORKSPACE/flash-kernel-output/BN61-Gen4-Assessment.md"
-          (cd "$GITHUB_WORKSPACE/flash-kernel-output" && sha256sum Image.gz dtbo.img dtbo-j3s.img alioth-sm8250-overlay.dtbo alioth-sm8250-overlay-j3s.dtbo kona.dtb kona-v2.dtb kona-v2.1.dtb config-report.txt BN61-STATUS.txt BN61-Reference-Analysis.md BN61-Gen4-Assessment.md J3S-DTBO-VERIFICATION.txt > SHA256SUMS.txt)
+          curl --fail --location --retry 5 --retry-all-errors --connect-timeout 30 --max-time 300 \\
+            'https://github.com/re-noroi/KernelSU/releases/download/2026.11.26-191506/noroiSU_2026.11.26_33878-release.apk' \\
+            --output "$GITHUB_WORKSPACE/flash-kernel-output/noroiSU_2026.11.26_33878-release.apk"
+          echo '44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff  $GITHUB_WORKSPACE/flash-kernel-output/noroiSU_2026.11.26_33878-release.apk' | sha256sum --check --status
+          echo "PASS: noroiSU APK SHA-256 matches GitHub release digest 44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff."
+          (cd "$GITHUB_WORKSPACE/flash-kernel-output" && sha256sum noroiSU_2026.11.26_33878-release.apk Image.gz dtbo.img dtbo-j3s.img alioth-sm8250-overlay.dtbo alioth-sm8250-overlay-j3s.dtbo kona.dtb kona-v2.dtb kona-v2.1.dtb config-report.txt BN61-STATUS.txt BN61-Reference-Analysis.md BN61-Gen4-Assessment.md J3S-DTBO-VERIFICATION.txt > SHA256SUMS.txt)
           {
             echo '# Flash Kernel v1.7 - alioth battery profiles'
             echo
@@ -425,7 +430,8 @@ jobs:
             echo '- Built-in driver: backslashxx/KernelSU v3.3.1-35 (commit a9f3e2dd767ad77ac40f3874da39a7002998071f)'
             echo '- MidoriSU Hook Type: Hybrid (CONFIG_KSU_KPROBES_KSUD=y; Kprobes enabled for early-boot hooks; branch-link/syscall-table hooks disabled)'
             echo '- NoMount: v2.2.0 built-in CONFIG_NOMOUNT=y from pinned commit bf1847f98fed382369c43bfd652cd93774b9b8e3'
-            echo '- Outputs: Image.gz, stock and J3S DTBO images/overlays, Kona base DTBs, J3S verification and BN61 hold status'
+            echo '- Optional manager: noroiSU 2026.11.26 APK; SHA-256 verified against GitHub release metadata; included in validation packages, not auto-installed'
+            echo '- Outputs: Image.gz, stock and J3S DTBO images/overlays, noroiSU manager APK, Kona base DTBs, J3S verification and BN61 hold status'
             echo '- This is a raw build artifact, not a flashable ZIP; no device-side testing performed.'
           } > "$GITHUB_WORKSPACE/flash-kernel-output/BUILD-REPORT.md"
       - name: Upload Flash Kernel stock and J3S raw artifacts

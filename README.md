@@ -34,6 +34,15 @@ O instalador mostra a información detectada do dispositivo e da ROM, pero non d
 4. Só para validación do empaquetado, executa manualmente o workflow de empaquetado co `RAW_RUN_ID` da compilación correcta.
 5. Revisa os resultados de integridade; o workflow non publica nin ofrece os ZIP para descarga.
 
+## KernelSU Manager adicional
+
+Os dous ZIP de validación inclúen, como ficheiro opcional na raíz, o APK
+noroiSU `2026.11.26-191506`. O workflow comproba o SHA-256
+`44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff` publicado cos metadatos da release antes de empaquetalo.
+O APK non se instala automaticamente: pódese instalar manualmente desde Android.
+O driver integrado no kernel segue sendo backslashxx KernelSU na revisión fixada;
+este manager engádese como aplicación separada e non cambia o driver nin os hooks.
+
 ## Seguridade
 
 - Non instales artefactos procedentes de execucións fallidas ou incompletas.
