@@ -56,3 +56,16 @@ Non se fixo compilación nin proba no teléfono. Este documento só rexistra evi
 - Non se alterou a base do kernel, DTS/DTBO nin ningún límite eléctrico. BN61 -6K segue reservada; non hai perfil nin artefacto -6K.
 
 **Estado:** fonte e rama MIUI identificadas; commit exacto do ZIP, compatibilidade da source co builder de alioth e migración verificable aínda pendentes. Non iniciar outra compilación ata validar eses elementos.
+
+
+## ZIP MIUI -5K inspeccionado, 30/11/2026
+
+Ficheiro achegado: butterflies-orchid_MIUI-HOS_15-11-5k.zip.
+
+- SHA-256 do ZIP: 36cb36f33e190c533944c8c08adf609e15f4b8740a762adec49440e134498b8c.
+- AnyKernel declara alioth/aliothin e activa a variante 5K polo nome do ZIP; copia 5k/dtb e 5k/dtbo.img sobre os ficheiros normais. Este nome activa esa ruta.
+- Image SHA-256: 1707388dbf7108d9a9b68c2a28847c589a671579ea1367713447d356b8835480. Release incorporado: 4.19.325-qti-kinoue64-g8ceb7724ea48; compilación 15/11/2026 21:10:40 WIB, Eva GCC 17.0.0 Bleeding Edge.
+- O ZIP identifica a variante de batería como J3S Sun 5000mAh Gen4. 5k/dtb é byte por byte igual a dtb (SHA-256 ccd3a6d76834423dbaebafc32333916a28e26bb142240f8d2bb96366dec5103d); os DTBO son distintos. 5k/dtbo.img SHA-256 874738660aafd89065d0ed2922a801c05b2731b54124e1ab9e7fb0bd35664430; dtbo.img SHA-256 41da5f450b4a063307134fa364f946a1d6fa08db9f3cd3898a928ca385021378.
+- A abreviatura g8ceb7724ea48 non resolve como commit accesible no repo público actual. O candidato pre-15/11 abd144b185f864e4892adadc9fcdd585fe8e0b0e segue sen ser autenticado como source do binario; a reescritura da rama fai que o HEAD presente tampouco reproduza o artefacto.
+- O workflow de Flash-Kernel xa prevé descargar e verificar o APK noroiSU do release 2026.11.26-191506 (SHA-256 44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff) como manager opcional. O APK é userspace; non engade nin substitúe o driver KernelSU no kernel. O run #68 que o incluía cancelouse antes de xerar artefactos porque usaba a base Raikiri.
+- Non se tocou o payload eléctrico J3S, o DTBO, nin o ZIP achegado. Non se fixo flash nin se publicou release. Non se pode afirmar unha recompilación actualizada de Butterflies ata recuperar e validar a source exacta, a configuración MIUI/alioth e o toolchain correspondente.
