@@ -1,0 +1,47 @@
+# Auditoría: Butterflies MIUI/HOS do 15/11/2026
+
+Estado: investigación documental; **non é unha build nin unha release**.
+
+## Telegram: evidencia directa
+
+Grupo: [vanilla's hide out](https://t.me/vanillasecrettouch). Subcanles visibles no grupo:
+
+- [yapping place](https://t.me/vanillasecrettouch/1)
+- [AOSP KERNEL](https://t.me/vanillasecrettouch/6)
+- [MIUI/HOS KERNEL (EXPERIMENTAL)](https://t.me/vanillasecrettouch/2424)
+- [kernel notes and stuff](https://t.me/vanillasecrettouch/75)
+
+A publicación MIUI/HOS do 15/11/2026 ofrece `butterflies-orchid_MIUI-HOS_15-11.zip` (26,4 MB), etiquetado `#EXPERIMENTAL #MIUI #HOS`. No mesmo día, AOSP publica `butterflies-sunflower_AOSP-CLO_15-11.zip` (26,4 MB), etiquetado `#STABLE #AOSP #CLO`. Son variantes distintas; o ZIP por si só non identifica a fonte nin o commit compilado.
+
+No chat principal, o autor apunta a [rezadinosaurus/android_kernel_qcom_sm8250](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250) e avisa de *force push* e dunha base “close to stock”. A descrición distingue:
+- `lineage-latte`: AOSP/CLO.
+- `lineage-mocca`: MIUI/HOS.
+- `lineage-base`: admite Clang e GCC; as outras ramas descríbense como GCC-only.
+
+O HEAD actual observado de `lineage-mocca` é `b198d5fc1647d73687467281455f17db7ddf7ba8` (28/11/2026; cambio de configuración de thermal dimming). **Non é o SHA da build do 15/11**. As ramas actuais `lineage-mocca` e `lineage-latte` diverxen: mocca ten 53 commits non compartidos e queda 182 detrás de latte na comparación actual. Esa comparación non se debe aplicar retroactivamente ao ZIP do día 15.
+
+## Notas e changelog
+
+O subcanle [kernel notes and stuff](https://t.me/vanillasecrettouch/75) contén:
+- Changelog do 06/08: merge de LineageOS SM8250 e do tag CLO `LA.UM.9.15.2.c29-01300-KAMORTA.QISI14c26.0`; Eva GCC bleeding-edge, FULL LTO, O2; uname falso 5.15; CASS, UCLAMP, ntsync, cambios de memoria/RCU, backports e optimizacións GCC. Tamén enumera cambios de GPU e parámetros de CPU: **non se portan nin se consideran seguros por aparecer no changelog**.
+- Nota do 17/08: proxecto centrado en batería/QOL, próximo a LineageOS stock; soporte A13–A17; Eva GCC, FULL LTO, opción experimental de ntsync, perfil 5K, WireGuard, xxksu e NoMount; MIUI/HOS aínda experimental.
+- Nota do 26/08: para MIUI/HOS, reverter dma-buf e os cambios de display dimming e engadir soporte para optimizacións de memoria en runtime de MIUI.
+
+O post público atribuído ao autor para 15/11 di que actualizou xxksu e Eva GCC e fixo pequenos arranxos. Non hai no material visible comando de compilación completo, versión identificable do toolchain Eva, configuración usada, hash do ZIP nin SHA da source do artefacto.
+
+## Comparación con Flash-Kernel
+
+Rama obxectivo: [Tinieblass/Git-KBuild — Flash-Kernel](https://github.com/Tinieblass/Git-KBuild/tree/Flash-Kernel). HEAD observado na comparación: `f374e5aac9dbb63b942113b09e2563527ec607c6`.
+
+O README desta rama fixa POCO F3 `alioth`, Linux 4.19.325, HyperOS 3/Android 16, KowSU/backslashxx, NoMount 2.2.0, perfil stock FMT/GY 4520 mAh e DTBO J3S Sun 5000 mAh separado. BN61 -6K segue reservada. A documentación di que os workflows existentes son de build/validación e que non deben producir publicacións; mantéñase esa fronteira.
+
+Butterflies parte da familia LineageOS/CLO e ten unha variante MIUI/HOS propia. Flash-Kernel ten unha base Raikiri e integracións propias. Sen SHA do build Butterflies do 15/11, ZIP autenticado e comparación de árbores, non hai base segura para cherry-pick, merge ou substitución de source. **Non se trasladan cambios eléctricos, perfís Gen4, DTS/DTBO, undervolt, límites de carga nin valores de corrente/tensión.**
+
+## Decisión e pasos que quedan
+
+1. Manter a base e os perfís actuais de Flash-Kernel. A evidencia de Telegram abonda para documentar a separación de variantes, non para actualizar o kernel ao snapshot publicado o 15/11.
+2. Non crear un perfil BN61 -6K nin reutilizar o payload J3S 5K. A valoración Gen4 existente indica que non hai conversión validada de QG a Gen4 nin payload auténtico da BN61.
+3. Para reproducir a build 15/11 fan falta o ZIP orixinal e SHA-256, o commit completo da rama `lineage-mocca` compilado, versión/URL exacta de Eva GCC e os comandos/configuración MIUI.
+4. Unha vez recibidos, comparar commits e DTS/DTBO/configuración fóra da rama estable; só integrar cambios non eléctricos despois dunha revisión de compatibilidade e validación de compilación.
+
+Non se fixo compilación nin proba no teléfono. Este documento só rexistra evidencia e condicións de avance.
