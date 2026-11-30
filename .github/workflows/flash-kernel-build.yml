@@ -410,8 +410,8 @@ jobs:
           cp "$BOOT/dts/vendor/qcom/kona.dtb" "$BOOT/dts/vendor/qcom/kona-v2.dtb" "$BOOT/dts/vendor/qcom/kona-v2.1.dtb" "$GITHUB_WORKSPACE/flash-kernel-output/"
           cp "$GITHUB_WORKSPACE/config-report.txt" "$GITHUB_WORKSPACE/flash-kernel-output/"
           cp "$GITHUB_WORKSPACE/research/battery/BN61-Gen4-Assessment.md" "$GITHUB_WORKSPACE/flash-kernel-output/BN61-Gen4-Assessment.md"
-          curl --fail --location --retry 5 --retry-all-errors --connect-timeout 30 --max-time 300 \\
-            'https://github.com/re-noroi/KernelSU/releases/download/2026.11.26-191506/noroiSU_2026.11.26_33878-release.apk' \\
+          curl --fail --location --retry 5 --retry-all-errors --connect-timeout 30 --max-time 300 \
+            'https://github.com/re-noroi/KernelSU/releases/download/2026.11.26-191506/noroiSU_2026.11.26_33878-release.apk' \
             --output "$GITHUB_WORKSPACE/flash-kernel-output/noroiSU_2026.11.26_33878-release.apk"
           (cd "$GITHUB_WORKSPACE/flash-kernel-output" && echo '44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff  noroiSU_2026.11.26_33878-release.apk' | sha256sum --check --status)
           echo "PASS: noroiSU APK SHA-256 matches GitHub release digest 44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff."
