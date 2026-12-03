@@ -1,0 +1,56 @@
+{
+  "scope": "Read-only local archive and saved historical logs; no connected-device access, execution, flashing or remote edits",
+  "archive": {
+    "name": "Butterflies-MIUI-HOS-15-11-5K-noroiSU-manager.zip",
+    "sha256": "6d01b10695957e82ed628f13a4090579d7d6ded6c7ccab96ca068eac04c492f5",
+    "image_sha256": "1707388dbf7108d9a9b68c2a28847c589a671579ea1367713447d356b8835480",
+    "kernel_release": "4.19.325-qti-kinoue64-g8ceb7724ea48",
+    "build_time_string": "Sun Nov 15 21:10:40 WIB 2026",
+    "five_k_dtbo_sha256": "874738660aafd89065d0ed2922a801c05b2731b54124e1ab9e7fb0bd35664430",
+    "normal_dtbo_sha256": "41da5f450b4a063307134fa364f946a1d6fa08db9f3cd3898a928ca385021378",
+    "installer_sha256": "f834a3a121d44b0860ce486f805cfb38b99ca853813ae3e913549de4a137a38f",
+    "selector": "AnyKernel script matches lowercase 5k in archive filename, then copies 5k/dtb and 5k/dtbo.img over root variants",
+    "six_k_evidence": "No 6k ZIP found in bounded filename search under Codex workspace; absence elsewhere is not established"
+  },
+  "alioth_overlay": {
+    "entry": "5k/dtbo.img",
+    "fdt_offset": 416,
+    "fdt_size": 454811,
+    "selection_basis": "FDT contains alioth marker; bootloader application and resulting live device tree not observed",
+    "charger_node": "/fragment@7/__overlay__/qcom,pm8150b@2/qcom,qpnp-smb5",
+    "fv_max_uv": 4460000,
+    "non_ffc_fv_max_uv": 4450000,
+    "six_pin_step_vf_uv_fcc_ua": [[4250000,6000000],[4450000,5400000],[4460000,3536000]],
+    "six_pin_step_enabled": true,
+    "support_ffc": true,
+    "software_jeita_enabled": true,
+    "cool_threshold_decic": 150,
+    "warm_threshold_decic": 480,
+    "battery_node": "/fragment@127/__overlay__/qcom,battery-data/qcom,4599811_xiaomi_j3ssun_5000mah_averaged_masterslave_may28th2020",
+    "battery_type": "j3ssun_5000mah",
+    "six_pin_battery": true,
+    "ffc_cc_cv_threshold_mv": 4490,
+    "profile_length": 416,
+    "profile_sha256": "433cf6279d867be89b08ddb10a7fff0460c42c944cd253f702733033eef603dd",
+    "normal_dtbo_comparison": "Same listed charger and J3S profile properties in alioth-marked FDT of normal dtbo.img; whole images differ"
+  },
+  "historical_boot_evidence": {
+    "log_label": "android-logs-20261202-081719/kernel-anterior.txt",
+    "sha256": "830b2879bb20d25b61a756cea68c38b76c5b024ea9bbae81ab2ded8466599be7",
+    "observed": "Saved boot log lines 2-4 contain the same kernel release and build timestamp as archive Image and machine xiaomi alioth; estado.txt first line repeats kernel release",
+    "limits": "Kernel release matching supports historical same-build association; does not prove complete binary identity, selected DTBO, selected battery profile, FFC enabled, active votes or current state"
+  },
+  "primary_source_anchors": [
+    {"role":"Original alioth DTS snapshot", "git_blob":"c947dd6a715facbd0f358fc4fb07de437ecc2c97", "url":"https://api.github.com/repos/PocoF3Releases/kernel_xiaomi_sm8250/git/blobs/c947dd6a715facbd0f358fc4fb07de437ecc2c97"},
+    {"role":"Original Gen4 driver snapshot", "git_blob":"ba1af3dac45de5c1c3a25e066ed07c512d96c3ae", "url":"https://api.github.com/repos/PocoF3Releases/kernel_xiaomi_sm8250/git/blobs/ba1af3dac45de5c1c3a25e066ed07c512d96c3ae"},
+    {"role":"SMB5 parser reference", "git_blob":"daa89fcfcb0bd14950a9de9149623ef350baad56", "url":"https://api.github.com/repos/PocoF3Releases/kernel_xiaomi_sm8250/git/blobs/daa89fcfcb0bd14950a9de9149623ef350baad56"},
+    {"role":"SMB5 library fetched reference; not tied to Butterflies binary", "git_blob":"88e3882ce74d3fc3b510b380cf98d8eb06ae84af", "url":"https://api.github.com/repos/PocoF3Releases/kernel_xiaomi_sm8250/git/blobs/88e3882ce74d3fc3b510b380cf98d8eb06ae84af"}
+  ],
+  "source_semantics": {
+    "smb5_parser": "qpnp-smb5.c reads mi,six-pin-step-chg and mi,support-ffc; parses mi,six-pin-step-chg-params and disables step charging on invalid ranges",
+    "smb5_library": "smblib_set_fastcharge_mode passes boolean enable to BMS FASTCHARGE_MODE, checks SOC and temperature (plus DS28E16 authenticity when configured), updates termination current and toggles NON_FFC_VFLOAT_VOTER. six_pin_batt_step_chg_work updates FV/FCC votes using selected step; no-input branch clears its votes",
+    "fg_driver": "Original Gen4 getter returns fastcharge_mode_enabled boolean; CONSTANT_CHARGE_VOLTAGE reads FG_SRAM_VBATT_FULL. Thus historical fastcharge_mode=4440 is incompatible with this getter's units and cannot prove live FFC state",
+    "runtime_gap": "No exact source commit corresponding to Butterflies g8ceb7724ea48 established; these source references explain implementation, not verified execution in that binary",
+    "provenance_warning": "GitHub Contents and fetch_file calls for e26284f541876a3f3f9611740db500f00c7f3aea returned changed DTS/Gen4 content with different blob identifiers from archived report. Direct original Git-blob endpoints returned original content. Quarantine differing Contents response; do not silently overwrite pinned provenance"
+  }
+}
