@@ -147,5 +147,12 @@
     "result": "No directly usable public generator or input-to-output characterization experiment identified in this bounded search."
   },
   "profile_emitted": false,
-  "device_access": false
+  "device_access": false,
+  "uefi_mirror": {
+    "url": "https://github.com/Project-Aloha/mu_aloha_platforms/blob/22281eba1b5e787fa6d47967181ac418f07c4198/Platforms/KonaPkg/Device/xiaomi-umi/Binaries/RawFiles/BATTERY.PROVISION",
+    "commit": "22281eba1b5e787fa6d47967181ac418f07c4198",
+    "git_blob": "0fa28eacc471caca7b58e0bfd3772ced89d30b83",
+    "sha256": "41e8b47cee9ff5d5c5a892f7bb225c2b16296bc511462f1dd06abfa833dc5080",
+    "independent_characterizations_added": 0
+  }
 }
