@@ -539,3 +539,28 @@ The lowest unfiltered Alium residual interprets the known capacity word as an OC
 The [Sony community module audit](SONY-GEN4-PROFILE-COPY-AUDIT.json) checks twelve modified aging-level profiles against their source arrays. Each modification retains the other pack's first 412 bytes and changes only the two capacity bytes at 412–413. Both source 4400 mV profiles match pinned Sony OEM payloads. This module supplies examples of capacity edits and source copying. It supplies no QG-to-Gen4 curve encoder.
 
 The expanded probe's vector decoders were checked against the scalar source-format implementations over all 16-bit words. Additional checks verify polynomial order, source hashes and the known-capacity false positive. All artifacts are offline research reports. Exact-pack BN61 characterization, the profile curve map and a quantified model error remain pending.
+
+## To do da BN61 / Gen4 (2026-12-03)
+
+O obxectivo é saber se se pode obter un perfil Gen4 defendible para a NOHON BN61 no alioth. Hai dúas tarefas que poden avanzar en paralelo: identificar o formato nunha referencia pública e obter datos do pack real. O traballo no repositorio segue sendo offline.
+
+| Orde | Que falta | Como averigualo | Que pecha o paso |
+|---|---|---|---|
+| 1A | Límite e tensión física do pack | Identificar fabricante, modelo, revisión e lote. Conseguir a ficha que especifique o límite e pedir ao laboratorio unha lectura calibrada nos bornes. Se o laboratorio reproduce unha condición de funcionamento dentro do límite confirmado, emparellar a medida física e a telemetría por hora, corrente e temperatura. | Informe con límite, instrumento, incerteza e condicións de medida. A captura histórica de 4,498523 V queda separada mentres se descoñeza o estado do módulo BMS anterior. |
+| 1B | Unha referencia que permita illar unha curva | Buscar documentación de PM855GUI/PM8150GUI ou dúas exportacións do mesmo pack, coa mesma ferramenta e cun único cambio coñecido na curva. Fixar versión, fontes e hashes antes de comparar. Alium Jun15 serve para explorar con QG, mentres que MLP de datas próximas serve de contraste parcial. | Par controlado con cambio coñecido e rastrexable. |
+| 2 | Interpretación OCV e modelo dinámico Gen4 | Comparar as exportacións controladas por enderezo. Anotar posición, orde dos bytes, escala, coordenadas SOC e temperatura. Ensaiar nós non uniformes ou segmentos con bases locais cando haxa evidencia que permita acoutalos. Rastrexar o consumidor QG `BPIOCXVAR` para resolver o significado dos Z/Y ou obter a súa especificación. | A mesma regra reproduce outra exportación reservada e segue explicando que campos cambian e por que. Os residuos publícanse por SOC e temperatura. |
+| 3 | Curvas da BN61 exacta | Co límite do pack confirmado, obter do fabricante ou laboratorio OCV en repouso fronte a SOC e temperatura, capacidade, resposta a pulsos ou impedancia e curva NTC. Rexistrar tolerancias, condicións e mostras independentes. | Datos trazables do mesmo pack ou lote, suficientes para axustar e verificar por separado. As curvas M703 quedan como comparación. |
+| 4 | Candidato offline e erro | Cun exportador ou mapa validado, reproducir perfís de referencia e comparar o modelo candidato cos puntos BN61 reservados. Medir RMSE, erro máximo e erro de SOC por tramo. Acordar as tolerancias antes de avaliar. | Informe reproducible con fontes, métricas e límites de uso. A validación estrutural soamente acredita o formato. |
+| 5 | Revisión do destino | Identificar o kernel e DTBO exactos de Butterflies e seguir a selección do perfil, JEITA, o control do cargador e FFC. Contrastalos co límite verificado e co informe do laboratorio. | Evidencia separada para a calibración e para as proteccións de carga. |
+| 6 | Excel mestre | Localizar a copia actual de `Investigacion BN61` na Biblioteca e incorporar as ligazóns e os hashes. | Comprobar que se modificou o mestre correcto. A letra `E:` é a gravadora de CD. |
+
+### Proba nova de táboas e incrementos OCV
+
+O [programa](../../tools/probe_gen4_ocv_tables.py) e o [resultado con hashes](GEN4-OCV-TABLE-EXPERIMENT.json) cobren 719680 combinacións. Proban táboas de tensión de 16 bits, desprazamentos de 8 bits con base de 16 bits e incrementos acumulados con e sen signo. Cada hipótese usa nós equidistantes de SOC, interpolación lineal e escalas fixas. Os bytes xa identificados de Rslow e capacidade quedan excluídos. O programa pódese executar con `python tools/probe_gen4_ocv_tables.py reference-folder`, coas catro entradas fixadas no resultado.
+
+| Curva a 25 °C | RMSE en Alium, onde se escolleu a hipótese | RMSE en MLP coa mesma hipótese | Erro máximo en MLP |
+|---|---:|---:|---:|
+| V1 | 91,1 mV | 2097,7 mV | 2657,6 mV |
+| V2 | 114,2 mV | 115,4 mV | 390,4 mV |
+
+As táboas de valores absolutos e as de desprazamento respecto dunha base non superaron o filtro de forma en Alium. Os mellores incrementos de V1 tampouco superaron ese filtro en MLP. A selección conxunta exploratoria dá 104,0 mV (V1) e 114,8 mV (V2), usando ambas as referencias para escoller. Os controis de decodificación con secuencias coñecidas e a repetición do informe pasaron. O resultado descarta esta familia de táboas equidistantes como reconstrución precisa das curvas publicadas. Os erros pertencen ás hipóteses e referencias do ensaio. O erro do pack BN61 segue por medir.
