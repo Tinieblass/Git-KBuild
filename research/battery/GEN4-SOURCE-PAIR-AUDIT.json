@@ -1,0 +1,1631 @@
+{
+  "schema": "gen4-source-pair-diff-v1",
+  "sources": {
+    "203-4400": {
+      "file": "fg-gen4-batterydata-pdx203-tdk-4400mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx203-tdk-4400mv.dtsi",
+      "git_blob": "1dafa76c08ff653b93e8831c3dadb4916bd39401",
+      "source_sha256": "5aff7e01dec3410e2fcc36b9b0a6979e31723c69885c6025d00a068f27f695a2",
+      "payload_sha256": "a87128ac5246d02c3b9d0009d372e8d9b840866413b73f4558b7df0674532b77",
+      "internal_nominal_mAh": 3999,
+      "declared_checksum_hex": "BCD0"
+    },
+    "203-4370": {
+      "file": "fg-gen4-batterydata-pdx203-tdk-4370mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx203-tdk-4370mv.dtsi",
+      "git_blob": "bfeb03c0936a83e66a388a712d0df773d66baf33",
+      "source_sha256": "e54475fe798e3bc229c9e4fd813acacb81811c5a14e4e156e78f50aa50b1c2dc",
+      "payload_sha256": "c9176e22ce24ec7d5c09b19d8f3c57502d8a4cf653556b7102920cf93bc94efb",
+      "internal_nominal_mAh": 3925,
+      "declared_checksum_hex": "3F3B"
+    },
+    "203-4340": {
+      "file": "fg-gen4-batterydata-pdx203-tdk-4340mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx203-tdk-4340mv.dtsi",
+      "git_blob": "a385fb3329c2dee645a5afc0636aa31b03d4c816",
+      "source_sha256": "31bb91894d62a4eacf07784f806d49b83a64e6951819de07177a8ee01106ef3f",
+      "payload_sha256": "613cb4684246acb6621a54397e4129f02187e78b619d1c4b87fb8ee2eb2ee6d3",
+      "internal_nominal_mAh": 3853,
+      "declared_checksum_hex": "ED64"
+    },
+    "203-4300": {
+      "file": "fg-gen4-batterydata-pdx203-tdk-4300mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx203-tdk-4300mv.dtsi",
+      "git_blob": "c882776987394b13219002fc77d9581c53c93933",
+      "source_sha256": "726fed48f2240016c4dda1986d4c9a36c9960c39f28b98127ecec4550ee0497e",
+      "payload_sha256": "9bfa380a19652f80783dbdbf01143f0b909a5145cfb2b1dab22abc85d1e73fb3",
+      "internal_nominal_mAh": 3722,
+      "declared_checksum_hex": "A944"
+    },
+    "203-4250": {
+      "file": "fg-gen4-batterydata-pdx203-tdk-4250mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx203-tdk-4250mv.dtsi",
+      "git_blob": "8ad81b19d11c7b948b99fa9343bab45c3420b5ab",
+      "source_sha256": "15620b7fcd7621995efc7b26057dafb2369b3038c6b8f79c5c4ad85404a36663",
+      "payload_sha256": "974614eb592070a35a9d62230a8c2a6a604ed3cce5c26d1c34dc51d0a3d87fc8",
+      "internal_nominal_mAh": 3557,
+      "declared_checksum_hex": "0461"
+    },
+    "203-4200": {
+      "file": "fg-gen4-batterydata-pdx203-tdk-4200mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx203-tdk-4200mv.dtsi",
+      "git_blob": "fd60f5a40b9ae12845fdfde9afcd16c3d2df396f",
+      "source_sha256": "778212026435907801fdfd4d12aaaf5202b0359e459b8b311d521fb178e4f5da",
+      "payload_sha256": "db61474408f4bfec854262a81fabd7039d2d3fa729b92e530f699accecb3e94d",
+      "internal_nominal_mAh": 3369,
+      "declared_checksum_hex": "4FD6"
+    },
+    "206-4400": {
+      "file": "fg-gen4-batterydata-pdx206-tdk-4400mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx206-tdk-4400mv.dtsi",
+      "git_blob": "e3e1a601df096bcd049bde05872d01b05b3dba25",
+      "source_sha256": "3706a7b39836a74385e13f8b37e450f13f9449a1c2792dbd2e77325696b9f6c5",
+      "payload_sha256": "2815828dd43c1f65fb46e603ae1235c8ba158b829a1e0ad6f2d986dce15ea47e",
+      "internal_nominal_mAh": 4021,
+      "declared_checksum_hex": "04FB"
+    },
+    "206-4370": {
+      "file": "fg-gen4-batterydata-pdx206-tdk-4370mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx206-tdk-4370mv.dtsi",
+      "git_blob": "4afa0a827310e8934a333087561fa682b9cb57c4",
+      "source_sha256": "8a600ad988a26495aaba58e80843510ef51396011ab02af0d03e964ca75d158d",
+      "payload_sha256": "dfc21380b4a12a66e1492f47807285395f3950cf29ee6291b399b3377cde5440",
+      "internal_nominal_mAh": 3921,
+      "declared_checksum_hex": "9018"
+    },
+    "206-4340": {
+      "file": "fg-gen4-batterydata-pdx206-tdk-4340mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx206-tdk-4340mv.dtsi",
+      "git_blob": "6d9d234c8131da660113d0e33b631ccebc0b0ce7",
+      "source_sha256": "785b5643db3377e4c650a35509303e6c60c9ace7a85fb393ba5ce909623dd102",
+      "payload_sha256": "173ffda21661060e4673258cf1cbaabf22bd45d7a98fb8d6d78108ee929f88ca",
+      "internal_nominal_mAh": 3835,
+      "declared_checksum_hex": "FEE4"
+    },
+    "206-4300": {
+      "file": "fg-gen4-batterydata-pdx206-tdk-4300mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx206-tdk-4300mv.dtsi",
+      "git_blob": "9e1ce31803dfa245fa0b59fc431259aaee3751d7",
+      "source_sha256": "01d45efa2b513d67201e0b5e0bd84512355453a79ccc16e8b8effb0610d2e9f6",
+      "payload_sha256": "9af004f745834108f1dd4123289f698067e0ae4c0884e429c4d6b5a2e1b2858f",
+      "internal_nominal_mAh": 3719,
+      "declared_checksum_hex": "AFD5"
+    },
+    "206-4250": {
+      "file": "fg-gen4-batterydata-pdx206-tdk-4250mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx206-tdk-4250mv.dtsi",
+      "git_blob": "ed46e9d149fe5cee6793451463aaea5df3a6062d",
+      "source_sha256": "246f69cfbeb54617ba1984c13f8dcefdafadc53c02db2519af4ec8fe27235893",
+      "payload_sha256": "cf5697b2e3296e2f44acc4675d16b148ccdcc2db7287e182983aa4e955b75b29",
+      "internal_nominal_mAh": 3556,
+      "declared_checksum_hex": "9FBE"
+    },
+    "206-4200": {
+      "file": "fg-gen4-batterydata-pdx206-tdk-4200mv.dtsi",
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx206-tdk-4200mv.dtsi",
+      "git_blob": "15a3303c5f66fff250b0069ab98ccb097972b8ef",
+      "source_sha256": "6c19ca068479bb1d8abac0051b0ff4783de872babe7a6f497b23411fc38a4451",
+      "payload_sha256": "d6ce64f90d3d2f74281233a148e6412de502d6239d4af25c4cab570d64a5188c",
+      "internal_nominal_mAh": 3390,
+      "declared_checksum_hex": "9244"
+    },
+    "alium-feb7": {
+      "file": "alium-feb7.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/e12729bbaddde9e0d41f78b0f36c5a321875e043/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "4c79fcd4c6b533665e0379126c3d2c7e191238ad",
+      "source_sha256": "9e3d97f742daa621ec1dff09efae6eb196df90fe4f6afb1dd48caa162baa2f1a",
+      "payload_sha256": "590bd891bee0128dbf1d5550e22f237e898bf43a192f68b2dc861d75792fb927",
+      "internal_nominal_mAh": 3588,
+      "declared_checksum_hex": "B126"
+    },
+    "alium-jun15": {
+      "file": "alium-jun15.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/780330162348e550d0ba10d8d4745daf2b49e95c/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "22a8d112a783b6ebc59f2c1810adc4d04d6feef7",
+      "source_sha256": "329cc9435d7fd89cbb4e34f0440c2b22513ab87b51094e8e964b5d2efeeabe92",
+      "payload_sha256": "05744475a7110e695d68a4fac2d9675dbd4cd472856b2fd16eac08b5cbc4f13e",
+      "internal_nominal_mAh": 3588,
+      "declared_checksum_hex": "CDFB"
+    },
+    "alium-aug6": {
+      "file": "alium-aug6.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/db9b28b0f7d2d4c2a89263e7e22a7b65381c8326/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "83efb69d45836e7bda2a791a0e52404d313ded44",
+      "source_sha256": "f763867183ace59bd85f9ff20c83c1bcf10ab17e9106059e89694b7261b12263",
+      "payload_sha256": "2b5f80599e87cb95f40066465255225cdaaa998e789238adc2105f6b0636e6ae",
+      "internal_nominal_mAh": 3588,
+      "declared_checksum_hex": "99F7"
+    },
+    "alium-sept24-before": {
+      "file": "alium-sept24-before.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/c1732fc087dccd433c80ecf5fdf86fa9ce04bfb5/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "83efb69d45836e7bda2a791a0e52404d313ded44",
+      "source_sha256": "f763867183ace59bd85f9ff20c83c1bcf10ab17e9106059e89694b7261b12263",
+      "payload_sha256": "2b5f80599e87cb95f40066465255225cdaaa998e789238adc2105f6b0636e6ae",
+      "internal_nominal_mAh": 3588,
+      "declared_checksum_hex": "99F7"
+    },
+    "alium-sept24": {
+      "file": "alium-sept24.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/bfeee3e32332d9f7bb31ae81a5fc43f6d3fc3c8f/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "ad2d10c86459839dc80136d86c3f35c12a550ce8",
+      "source_sha256": "7bb322ee24d93f04a5756c69d429ff96dd3bd95c83b1946d112afa0d65edc531",
+      "payload_sha256": "06a76fffa9b71e9fea3a5d7f9762e586dd565159163c5134b6fbeb1430091b8a",
+      "internal_nominal_mAh": 3588,
+      "declared_checksum_hex": "1538"
+    },
+    "alium-sept24-later": {
+      "file": "alium-sept24-later.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/21aca2e848f6697311ad801176e4c4aa4ddc52c7/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "64977c7c9653e16df76c0e0f440069bbb2ddd9b2",
+      "source_sha256": "8976b6aafa44d2ae4110370e0bb422b2201786e202509af24e78bdc0f31bf51a",
+      "payload_sha256": "06a76fffa9b71e9fea3a5d7f9762e586dd565159163c5134b6fbeb1430091b8a",
+      "internal_nominal_mAh": 3588,
+      "declared_checksum_hex": "1538"
+    },
+    "mlp-mar27": {
+      "file": "mlp-mar27.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/ec453551453b43bb7903ff9fa50534adc6905af6/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-mlp466076-3250mah.dtsi",
+      "git_blob": "ab69f4e034f666688d690a9b8755d8faaf1296c7",
+      "source_sha256": "4a67419a02a2679f24a84a0258e9b42b241e95b72d6fbb3a02deeaebdb43af25",
+      "payload_sha256": "6a6c4988f7b3446904776423b1725881b573d67ff1d92474f0defd1eb2e8f0ad",
+      "internal_nominal_mAh": 3384,
+      "declared_checksum_hex": "C5FF"
+    },
+    "mlp-sept24": {
+      "file": "mlp-sept24.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/1b0169fd008131dbc4c1c7fffb488ef269812602/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-mlp466076-3250mah.dtsi",
+      "git_blob": "552c888d1510fe7b951f6c15c41a3516b261265f",
+      "source_sha256": "49b22065bbe37d765f164c9d8fe8269a53e7731b6ea95147e1fa2a0555c1afc8",
+      "payload_sha256": "8591509835b587821d03545e3a0642616068b27fb7988ed4f755ec34123de95e",
+      "internal_nominal_mAh": 3314,
+      "declared_checksum_hex": "7F72"
+    },
+    "alium-jeita-before": {
+      "file": "alium-jeita-before.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/0947518c6292d02f8478e691a34ce877c5272a15/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "595eba0b1d4cae1321a666a0922634e1151d9430",
+      "source_sha256": "41c3825769083758cf2ff3aaa7cf3adc95323ce95cc127c36a27c01ad5ca47b7",
+      "payload_sha256": "06a76fffa9b71e9fea3a5d7f9762e586dd565159163c5134b6fbeb1430091b8a",
+      "internal_nominal_mAh": 3588,
+      "declared_checksum_hex": "1538"
+    },
+    "alium-jeita-after": {
+      "file": "alium-jeita-after.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/170c190d0251b09293439a4591bb87873c48e997/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "e8a8417c5c8b23d482d75cd58020cd3fb2152472",
+      "source_sha256": "2069ab93bcd7049835ec80fd1f21aaa1722d1f2c7c3cc5d919547dd890102357",
+      "payload_sha256": "06a76fffa9b71e9fea3a5d7f9762e586dd565159163c5134b6fbeb1430091b8a",
+      "internal_nominal_mAh": 3588,
+      "declared_checksum_hex": "1538"
+    },
+    "alium-step-before": {
+      "file": "alium-step-before.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/6c21ab563f51c441c6e1607017749aee040c7a8d/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "f1a47e24244fb1486d22703d5b3cd41c94555d5c",
+      "source_sha256": "f813d0ae798b7320e0f757107586237a866162904de1f1e9c3590c9131593415",
+      "payload_sha256": "590bd891bee0128dbf1d5550e22f237e898bf43a192f68b2dc861d75792fb927",
+      "internal_nominal_mAh": 3588,
+      "declared_checksum_hex": "B126"
+    },
+    "alium-step-after": {
+      "file": "alium-step-after.dtsi",
+      "url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/9f9a1050d8676339b98c31fd73117adeddf74c7a/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "4c79fcd4c6b533665e0379126c3d2c7e191238ad",
+      "source_sha256": "9e3d97f742daa621ec1dff09efae6eb196df90fe4f6afb1dd48caa162baa2f1a",
+      "payload_sha256": "590bd891bee0128dbf1d5550e22f237e898bf43a192f68b2dc861d75792fb927",
+      "internal_nominal_mAh": 3588,
+      "declared_checksum_hex": "B126"
+    }
+  },
+  "pairs": [
+    {
+      "before": "203-4400",
+      "after": "203-4370",
+      "kind": "Sony OEM adjacent aging levels",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 248,
+      "changed_bytes_without_a_mapped_field": 244,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "27": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "412": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false
+    },
+    {
+      "before": "203-4370",
+      "after": "203-4340",
+      "kind": "Sony OEM adjacent aging levels",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 247,
+      "changed_bytes_without_a_mapped_field": 244,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "412": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false
+    },
+    {
+      "before": "203-4340",
+      "after": "203-4300",
+      "kind": "Sony OEM adjacent aging levels",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 250,
+      "changed_bytes_without_a_mapped_field": 245,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "27": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "412": "internal capacity",
+        "413": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false
+    },
+    {
+      "before": "203-4300",
+      "after": "203-4250",
+      "kind": "Sony OEM adjacent aging levels",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 272,
+      "changed_bytes_without_a_mapped_field": 267,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "27": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "412": "internal capacity",
+        "413": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false
+    },
+    {
+      "before": "203-4250",
+      "after": "203-4200",
+      "kind": "Sony OEM adjacent aging levels",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 253,
+      "changed_bytes_without_a_mapped_field": 250,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "412": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false
+    },
+    {
+      "before": "206-4400",
+      "after": "206-4370",
+      "kind": "Sony OEM adjacent aging levels",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 242,
+      "changed_bytes_without_a_mapped_field": 239,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "412": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false
+    },
+    {
+      "before": "206-4370",
+      "after": "206-4340",
+      "kind": "Sony OEM adjacent aging levels",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 257,
+      "changed_bytes_without_a_mapped_field": 251,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "27": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "29": "Rslow coefficient",
+        "412": "internal capacity",
+        "413": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false
+    },
+    {
+      "before": "206-4340",
+      "after": "206-4300",
+      "kind": "Sony OEM adjacent aging levels",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 263,
+      "changed_bytes_without_a_mapped_field": 260,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "27": "Rslow coefficient",
+        "412": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false
+    },
+    {
+      "before": "206-4300",
+      "after": "206-4250",
+      "kind": "Sony OEM adjacent aging levels",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 259,
+      "changed_bytes_without_a_mapped_field": 255,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "412": "internal capacity",
+        "413": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false
+    },
+    {
+      "before": "206-4250",
+      "after": "206-4200",
+      "kind": "Sony OEM adjacent aging levels",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 263,
+      "changed_bytes_without_a_mapped_field": 259,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "27": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "412": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false
+    },
+    {
+      "before": "alium-feb7",
+      "after": "alium-jun15",
+      "change_url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/commit/4f30ff4bf5c6f2c4ff58347cea083249f15ef721",
+      "kind": "Qualcomm recharacterization; export GUI revision changes",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 28,
+      "different_byte_ranges_inclusive": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          26,
+          28
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          50,
+          50
+        ],
+        [
+          52,
+          55
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          102,
+          102
+        ]
+      ],
+      "different_sram_word_ranges_inclusive": [
+        [
+          67,
+          69
+        ],
+        [
+          74,
+          75
+        ],
+        [
+          78,
+          79
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          85,
+          92
+        ],
+        [
+          95,
+          102
+        ],
+        [
+          116,
+          116
+        ]
+      ],
+      "changed_bytes_without_a_mapped_field": 25,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "27": "Rslow coefficient",
+        "28": "Rslow coefficient"
+      },
+      "rslow_shape_bit_changed": false,
+      "modified_metadata": {
+        "qcom,battery-type": {
+          "before": "\"alium_860_89032_0000_3600mah_feb7th2018\"",
+          "after": "\"alium_860_89032_0000_3600mah_jun15th2018\""
+        },
+        "qcom,checksum": {
+          "before": "<0xB126>",
+          "after": "<0xCDFB>"
+        },
+        "qcom,gui-version": {
+          "before": "\"PM8150GUI - 0.0.0.26\"",
+          "after": "\"PM8150GUI - 1.0.0.7\""
+        },
+        "qcom,rslow-low-coeffs": {
+          "before": null,
+          "after": "<0xa7 0xd5 0x0e 0x13>"
+        },
+        "qcom,rslow-normal-coeffs": {
+          "before": null,
+          "after": "<0xa4 0x01 0x24 0x13>"
+        },
+        "qcom,therm-pull-up": {
+          "before": null,
+          "after": "<100>"
+        }
+      }
+    },
+    {
+      "before": "alium-jun15",
+      "after": "alium-aug6",
+      "change_url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/commit/db9b28b0f7d2d4c2a89263e7e22a7b65381c8326",
+      "kind": "Qualcomm recharacterization; GUI revision and cold Rslow metadata change",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 35,
+      "different_byte_ranges_inclusive": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          38,
+          52
+        ],
+        [
+          54,
+          55
+        ]
+      ],
+      "different_sram_word_ranges_inclusive": [
+        [
+          66,
+          69
+        ],
+        [
+          71,
+          76
+        ],
+        [
+          84,
+          92
+        ]
+      ],
+      "changed_bytes_without_a_mapped_field": 35,
+      "mapped_byte_changes": {},
+      "rslow_shape_bit_changed": false,
+      "modified_metadata": {
+        "qcom,battery-type": {
+          "before": "\"alium_860_89032_0000_3600mah_jun15th2018\"",
+          "after": "\"alium_860_89032_0000_3600mah_aug6th2018\""
+        },
+        "qcom,checksum": {
+          "before": "<0xCDFB>",
+          "after": "<0x99F7>"
+        },
+        "qcom,gui-version": {
+          "before": "\"PM8150GUI - 1.0.0.7\"",
+          "after": "\"PM855GUI - 1.0.0.10\""
+        },
+        "qcom,rslow-low-coeffs": {
+          "before": "<0xa7 0xd5 0x0e 0x13>",
+          "after": "<0xa4 0x01 0x24 0x13>"
+        }
+      }
+    },
+    {
+      "before": "alium-aug6",
+      "after": "alium-sept24-before",
+      "change_url": null,
+      "kind": "Source identity control across commits",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 0,
+      "different_byte_ranges_inclusive": [],
+      "different_sram_word_ranges_inclusive": [],
+      "changed_bytes_without_a_mapped_field": 0,
+      "mapped_byte_changes": {},
+      "rslow_shape_bit_changed": false,
+      "modified_metadata": {}
+    },
+    {
+      "before": "alium-sept24-before",
+      "after": "alium-sept24",
+      "change_url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/commit/bfeee3e32332d9f7bb31ae81a5fc43f6d3fc3c8f",
+      "kind": "Qualcomm recharacterization with unchanged GUI version",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 151,
+      "different_byte_ranges_inclusive": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          12,
+          24
+        ],
+        [
+          26,
+          33
+        ],
+        [
+          38,
+          40
+        ],
+        [
+          42,
+          56
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          86,
+          86
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          94,
+          94
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          98,
+          98
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          104,
+          104
+        ],
+        [
+          106,
+          106
+        ],
+        [
+          108,
+          108
+        ],
+        [
+          110,
+          110
+        ],
+        [
+          112,
+          112
+        ],
+        [
+          114,
+          114
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          118,
+          118
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          206,
+          211
+        ],
+        [
+          214,
+          219
+        ],
+        [
+          221,
+          221
+        ],
+        [
+          223,
+          223
+        ],
+        [
+          225,
+          230
+        ],
+        [
+          232,
+          232
+        ],
+        [
+          234,
+          235
+        ],
+        [
+          240,
+          246
+        ],
+        [
+          248,
+          252
+        ],
+        [
+          254,
+          254
+        ],
+        [
+          256,
+          258
+        ],
+        [
+          260,
+          260
+        ],
+        [
+          262,
+          262
+        ],
+        [
+          264,
+          264
+        ],
+        [
+          266,
+          266
+        ],
+        [
+          268,
+          268
+        ],
+        [
+          270,
+          270
+        ],
+        [
+          272,
+          272
+        ],
+        [
+          274,
+          274
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          278,
+          278
+        ],
+        [
+          280,
+          280
+        ],
+        [
+          282,
+          282
+        ],
+        [
+          284,
+          284
+        ],
+        [
+          286,
+          286
+        ],
+        [
+          288,
+          288
+        ],
+        [
+          290,
+          290
+        ],
+        [
+          292,
+          292
+        ],
+        [
+          294,
+          294
+        ],
+        [
+          296,
+          296
+        ],
+        [
+          298,
+          298
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          302,
+          302
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          306,
+          306
+        ],
+        [
+          308,
+          308
+        ],
+        [
+          310,
+          310
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          314,
+          314
+        ],
+        [
+          316,
+          316
+        ],
+        [
+          318,
+          318
+        ],
+        [
+          320,
+          320
+        ],
+        [
+          322,
+          322
+        ]
+      ],
+      "different_sram_word_ranges_inclusive": [
+        [
+          66,
+          69
+        ],
+        [
+          71,
+          81
+        ],
+        [
+          84,
+          98
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          102,
+          125
+        ],
+        [
+          155,
+          156
+        ],
+        [
+          160,
+          160
+        ],
+        [
+          167,
+          170
+        ],
+        [
+          172,
+          182
+        ],
+        [
+          185,
+          226
+        ]
+      ],
+      "changed_bytes_without_a_mapped_field": 147,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "27": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "29": "Rslow coefficient"
+      },
+      "rslow_shape_bit_changed": false,
+      "modified_metadata": {
+        "qcom,battery-type": {
+          "before": "\"alium_860_89032_0000_3600mah_aug6th2018\"",
+          "after": "\"alium_860_89032_0000_3600mah_sept24th2018\""
+        },
+        "qcom,checksum": {
+          "before": "<0x99F7>",
+          "after": "<0x1538>"
+        },
+        "qcom,rslow-low-coeffs": {
+          "before": "<0xa4 0x01 0x24 0x13>",
+          "after": "<0x51 0x04 0xd0 0x13>"
+        },
+        "qcom,rslow-normal-coeffs": {
+          "before": "<0xa4 0x01 0x24 0x13>",
+          "after": "<0xdf 0x02 0x77 0x1a>"
+        }
+      }
+    },
+    {
+      "before": "alium-sept24",
+      "after": "alium-sept24-later",
+      "change_url": null,
+      "kind": "Same dated export in a later source revision",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 0,
+      "different_byte_ranges_inclusive": [],
+      "different_sram_word_ranges_inclusive": [],
+      "changed_bytes_without_a_mapped_field": 0,
+      "mapped_byte_changes": {},
+      "rslow_shape_bit_changed": false,
+      "modified_metadata": {
+        "qcom,jeita-fcc-ranges": {
+          "before": "<0 100 2500000 110 400 5400000 410 450 2500000>",
+          "after": "<0 100 2500000 101 400 3600000 401 450 2500000>"
+        },
+        "qcom,jeita-fv-ranges": {
+          "before": "<0 100 4250000 110 400 4350000 410 450 4250000>",
+          "after": "<0 100 4250000 101 400 4350000 401 450 4250000>"
+        },
+        "qcom,jeita-hard-thresholds": {
+          "before": null,
+          "after": "<0x58cd 0x20b8>"
+        },
+        "qcom,jeita-soft-fcc-ua": {
+          "before": null,
+          "after": "<2500000 2500000>"
+        },
+        "qcom,jeita-soft-fv-uv": {
+          "before": null,
+          "after": "<4250000 4250000>"
+        },
+        "qcom,jeita-soft-hys-thresholds": {
+          "before": null,
+          "after": "<0x48d4 0x2943>"
+        },
+        "qcom,jeita-soft-thresholds": {
+          "before": null,
+          "after": "<0x4ccc 0x25e3>"
+        },
+        "qcom,step-chg-ranges": {
+          "before": "<3600000 4200000 5400000 4201000 4300000 3600000 4301000 4350000 2500000>",
+          "after": "<3600000 3800000 5400000 3800001 4300000 3600000 4300001 4350000 2500000>"
+        }
+      }
+    },
+    {
+      "before": "mlp-mar27",
+      "after": "mlp-sept24",
+      "change_url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/commit/1b0169fd008131dbc4c1c7fffb488ef269812602",
+      "kind": "Qualcomm recharacterization; export GUI revision changes",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 301,
+      "different_byte_ranges_inclusive": [
+        [
+          2,
+          9
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          30
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          38,
+          56
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          86,
+          86
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          94,
+          94
+        ],
+        [
+          96,
+          98
+        ],
+        [
+          100,
+          102
+        ],
+        [
+          104,
+          104
+        ],
+        [
+          106,
+          110
+        ],
+        [
+          112,
+          120
+        ],
+        [
+          123,
+          132
+        ],
+        [
+          134,
+          140
+        ],
+        [
+          142,
+          146
+        ],
+        [
+          148,
+          154
+        ],
+        [
+          156,
+          158
+        ],
+        [
+          160,
+          166
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          170,
+          176
+        ],
+        [
+          178,
+          184
+        ],
+        [
+          186,
+          188
+        ],
+        [
+          190,
+          190
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          194,
+          199
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          204,
+          208
+        ],
+        [
+          210,
+          211
+        ],
+        [
+          213,
+          235
+        ],
+        [
+          240,
+          242
+        ],
+        [
+          244,
+          258
+        ],
+        [
+          260,
+          260
+        ],
+        [
+          262,
+          262
+        ],
+        [
+          264,
+          264
+        ],
+        [
+          266,
+          266
+        ],
+        [
+          268,
+          268
+        ],
+        [
+          270,
+          270
+        ],
+        [
+          272,
+          274
+        ],
+        [
+          276,
+          278
+        ],
+        [
+          280,
+          280
+        ],
+        [
+          282,
+          282
+        ],
+        [
+          284,
+          292
+        ],
+        [
+          294,
+          294
+        ],
+        [
+          296,
+          296
+        ],
+        [
+          298,
+          298
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          302,
+          302
+        ],
+        [
+          304,
+          308
+        ],
+        [
+          310,
+          310
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          314,
+          318
+        ],
+        [
+          320,
+          320
+        ],
+        [
+          322,
+          322
+        ],
+        [
+          326,
+          326
+        ],
+        [
+          328,
+          332
+        ],
+        [
+          334,
+          334
+        ],
+        [
+          336,
+          338
+        ],
+        [
+          340,
+          340
+        ],
+        [
+          342,
+          342
+        ],
+        [
+          344,
+          348
+        ],
+        [
+          350,
+          351
+        ],
+        [
+          354,
+          360
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          364,
+          370
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          374,
+          375
+        ],
+        [
+          377,
+          378
+        ],
+        [
+          380,
+          386
+        ],
+        [
+          388,
+          388
+        ],
+        [
+          390,
+          390
+        ],
+        [
+          392,
+          396
+        ],
+        [
+          398,
+          398
+        ],
+        [
+          400,
+          400
+        ],
+        [
+          402,
+          404
+        ],
+        [
+          406,
+          406
+        ],
+        [
+          412,
+          413
+        ]
+      ],
+      "different_sram_word_ranges_inclusive": [
+        [
+          66,
+          69
+        ],
+        [
+          71,
+          81
+        ],
+        [
+          83,
+          165
+        ],
+        [
+          167,
+          182
+        ],
+        [
+          185,
+          226
+        ],
+        [
+          228,
+          240
+        ],
+        [
+          242,
+          268
+        ],
+        [
+          271,
+          271
+        ]
+      ],
+      "changed_bytes_without_a_mapped_field": 295,
+      "mapped_byte_changes": {
+        "26": "Rslow coefficient",
+        "27": "Rslow coefficient",
+        "28": "Rslow coefficient",
+        "29": "Rslow coefficient",
+        "412": "internal capacity",
+        "413": "internal capacity"
+      },
+      "rslow_shape_bit_changed": false,
+      "modified_metadata": {
+        "qcom,battery-type": {
+          "before": "\"mlp466076_3250mah_mar27th2018\"",
+          "after": "\"qrd855_mlp466076_3200mah_sept24th2018\""
+        },
+        "qcom,checksum": {
+          "before": "<0xC5FF>",
+          "after": "<0x7F72>"
+        },
+        "qcom,gui-version": {
+          "before": "\"PM8150GUI - 0.0.0.32\"",
+          "after": "\"PM8150GUI - 1.0.0.10\""
+        },
+        "qcom,rslow-low-coeffs": {
+          "before": null,
+          "after": "<0x07 0x15 0x8d 0xf5>"
+        },
+        "qcom,rslow-normal-coeffs": {
+          "before": null,
+          "after": "<0x43 0xfc 0xc9 0x12>"
+        }
+      }
+    },
+    {
+      "before": "alium-jeita-before",
+      "after": "alium-jeita-after",
+      "change_url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/commit/170c190d0251b09293439a4591bb87873c48e997",
+      "kind": "Known JEITA-only source change, negative control",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 0,
+      "different_byte_ranges_inclusive": [],
+      "different_sram_word_ranges_inclusive": [],
+      "changed_bytes_without_a_mapped_field": 0,
+      "mapped_byte_changes": {},
+      "rslow_shape_bit_changed": false,
+      "modified_metadata": {
+        "qcom,jeita-fcc-ranges": {
+          "before": "<0 100 2500000 110 400 5400000 410 450 2500000>",
+          "after": "<0 100 2500000 110 400 3600000 410 450 2500000>"
+        },
+        "qcom,jeita-hard-thresholds": {
+          "before": null,
+          "after": "<0x58cd 0x20b8>"
+        },
+        "qcom,jeita-soft-fcc-ua": {
+          "before": null,
+          "after": "<2500000 2500000>"
+        },
+        "qcom,jeita-soft-fv-uv": {
+          "before": null,
+          "after": "<4250000 4250000>"
+        },
+        "qcom,jeita-soft-hys-thresholds": {
+          "before": null,
+          "after": "<0x48d4 0x2943>"
+        },
+        "qcom,jeita-soft-thresholds": {
+          "before": null,
+          "after": "<0x4ccc 0x25e3>"
+        }
+      }
+    },
+    {
+      "before": "alium-step-before",
+      "after": "alium-step-after",
+      "change_url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/commit/9f9a1050d8676339b98c31fd73117adeddf74c7a",
+      "kind": "Known charging current, JEITA and step charging source change, negative control",
+      "isolates_known_ocv_input": false,
+      "different_bytes": 0,
+      "different_byte_ranges_inclusive": [],
+      "different_sram_word_ranges_inclusive": [],
+      "changed_bytes_without_a_mapped_field": 0,
+      "mapped_byte_changes": {},
+      "rslow_shape_bit_changed": false,
+      "modified_metadata": {
+        "qcom,fastchg-current-ma": {
+          "before": "<3600>",
+          "after": "<5400>"
+        },
+        "qcom,jeita-fcc-ranges": {
+          "before": null,
+          "after": "<0 100 2500000 110 400 5400000 410 450 2500000>"
+        },
+        "qcom,jeita-fv-ranges": {
+          "before": null,
+          "after": "<0 100 4250000 110 400 4350000 410 450 4250000>"
+        },
+        "qcom,step-chg-ranges": {
+          "before": null,
+          "after": "<3600000 4200000 5400000 4201000 4300000 3600000 4301000 4350000 2500000>"
+        }
+      }
+    }
+  ],
+  "gen4_profile_emitted": false,
+  "safe_to_flash": false,
+  "verification": {
+    "source_snapshots": 24,
+    "distinct_git_blobs": 22,
+    "distinct_payloads": 18,
+    "pairs": 18,
+    "source_git_blobs_verified": true,
+    "all_declared_checksums_match": true,
+    "repeated_report_byte_identical": true,
+    "script_sha256": "5891a80723766f34f69f2dd87179e895ef19a38d4dc559a6647d7f0c71e6d75c",
+    "full_stdout_report_sha256": "bd74a1968657665feb08794827cf08608a4f17ac872973bb10d4fcf9afd85dbb",
+    "python_version": "3.11.9"
+  },
+  "reproduction": "Save every pinned source under its listed file name in reference-folder. Use this summary as the manifest: python tools/compare_gen4_source_pairs.py research/battery/GEN4-SOURCE-PAIR-AUDIT.json reference-folder"
+}
