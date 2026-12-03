@@ -1,0 +1,189 @@
+{
+  "schema": "gen4-expanded-single-polynomial-summary-v1",
+  "full_report_sha256": "abd094703210316e9f1fa855f0ed816d30f13f943e2221c8379f6d597591742a",
+  "script_sha256": "82c1fa228346359391b78eb136b3daac4fc553a95889f581f5ee549e8753fd7e",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "temperature_C": 25,
+  "candidates_per_branch": 4954656,
+  "candidate_branch_evaluations": 9909312,
+  "semantic_candidates_per_branch": 4648112,
+  "semantic_candidate_branch_evaluations": 9296224,
+  "semantic_exclusion": {
+    "rule": "Exclude actual consumed coefficient bytes overlapping known Rslow bytes 26:30 or capacity bytes 412:414",
+    "excluded_byte_offsets": [
+      26,
+      27,
+      28,
+      29,
+      412,
+      413
+    ],
+    "tracked_but_not_excluded": "Known Rslow configuration byte 352 overlap"
+  },
+  "best_training_selected": {
+    "v1": {
+      "encoding": "signed16",
+      "byteorder": "little",
+      "degree": 3,
+      "word_stride": 1,
+      "coefficient_order": "descending",
+      "soc_coordinate": "soc_fraction",
+      "output_scale_to_V": 0.001,
+      "offset_bytes": 406,
+      "training_rmse_mV": 109.62436007383332,
+      "heldout_mlp_rmse_mV": 340.7014553507365,
+      "known_rslow_overlap": false,
+      "known_capacity_overlap": true,
+      "rslow_config_byte_352_consumed": false,
+      "alium_max_absolute_error_mV": 588.0000000000001,
+      "mlp_max_absolute_error_mV": 401.946208
+    },
+    "v2": {
+      "encoding": "signed16",
+      "byteorder": "little",
+      "degree": 3,
+      "word_stride": 1,
+      "coefficient_order": "descending",
+      "soc_coordinate": "soc_fraction",
+      "output_scale_to_V": 0.001,
+      "offset_bytes": 406,
+      "training_rmse_mV": 127.11439100257141,
+      "heldout_mlp_rmse_mV": 315.6100539762962,
+      "known_rslow_overlap": false,
+      "known_capacity_overlap": true,
+      "rslow_config_byte_352_consumed": false,
+      "alium_max_absolute_error_mV": 786,
+      "mlp_max_absolute_error_mV": 358.2462080000002
+    }
+  },
+  "best_joint_exploratory": {
+    "v1": {
+      "encoding": "gen4_signed_mantissa",
+      "byteorder": "big",
+      "degree": 3,
+      "word_stride": 1,
+      "coefficient_order": "descending",
+      "soc_coordinate": "soc_fraction",
+      "output_scale_to_V": 1,
+      "offset_bytes": 391,
+      "training_rmse_mV": 131.13171311313772,
+      "heldout_mlp_rmse_mV": 181.18419999514018,
+      "known_rslow_overlap": false,
+      "known_capacity_overlap": false,
+      "rslow_config_byte_352_consumed": false,
+      "joint_exploratory_rmse_mV": 158.15062521511766
+    },
+    "v2": {
+      "encoding": "gen4_signed_mantissa",
+      "byteorder": "big",
+      "degree": 3,
+      "word_stride": 1,
+      "coefficient_order": "descending",
+      "soc_coordinate": "soc_fraction",
+      "output_scale_to_V": 1,
+      "offset_bytes": 391,
+      "training_rmse_mV": 127.3508841665143,
+      "heldout_mlp_rmse_mV": 171.15917788311538,
+      "known_rslow_overlap": false,
+      "known_capacity_overlap": false,
+      "rslow_config_byte_352_consumed": false,
+      "joint_exploratory_rmse_mV": 150.85375678387476
+    }
+  },
+  "semantic_filtered_training_selected": {
+    "v1": {
+      "encoding": "legacy_implicit_one",
+      "byteorder": "little",
+      "degree": 11,
+      "word_stride": 1,
+      "coefficient_order": "descending",
+      "soc_coordinate": "one_minus_soc",
+      "output_scale_to_V": 0.0001,
+      "offset_bytes": 335,
+      "training_rmse_mV": 124.73257025564192,
+      "heldout_mlp_rmse_mV": 3678.4142833714054,
+      "known_rslow_overlap": false,
+      "known_capacity_overlap": false,
+      "rslow_config_byte_352_consumed": true,
+      "alium_max_absolute_error_mV": 565.6792838752272,
+      "mlp_max_absolute_error_mV": 4382.0984375
+    },
+    "v2": {
+      "encoding": "gen4_signed_mantissa",
+      "byteorder": "big",
+      "degree": 3,
+      "word_stride": 1,
+      "coefficient_order": "descending",
+      "soc_coordinate": "soc_fraction",
+      "output_scale_to_V": 1,
+      "offset_bytes": 391,
+      "training_rmse_mV": 127.3508841665143,
+      "heldout_mlp_rmse_mV": 171.15917788311538,
+      "known_rslow_overlap": false,
+      "known_capacity_overlap": false,
+      "rslow_config_byte_352_consumed": false,
+      "alium_max_absolute_error_mV": 494.87499999999994,
+      "mlp_max_absolute_error_mV": 395.84375000000006
+    }
+  },
+  "semantic_filtered_joint_exploratory": {
+    "v1": {
+      "encoding": "gen4_signed_mantissa",
+      "byteorder": "big",
+      "degree": 3,
+      "word_stride": 1,
+      "coefficient_order": "descending",
+      "soc_coordinate": "soc_fraction",
+      "output_scale_to_V": 1,
+      "offset_bytes": 391,
+      "training_rmse_mV": 131.13171311313772,
+      "heldout_mlp_rmse_mV": 181.18419999514018,
+      "known_rslow_overlap": false,
+      "known_capacity_overlap": false,
+      "rslow_config_byte_352_consumed": false,
+      "joint_exploratory_rmse_mV": 158.15062521511766,
+      "alium_max_absolute_error_mV": 296.875,
+      "mlp_max_absolute_error_mV": 394.6437500000002
+    },
+    "v2": {
+      "encoding": "gen4_signed_mantissa",
+      "byteorder": "big",
+      "degree": 3,
+      "word_stride": 1,
+      "coefficient_order": "descending",
+      "soc_coordinate": "soc_fraction",
+      "output_scale_to_V": 1,
+      "offset_bytes": 391,
+      "training_rmse_mV": 127.3508841665143,
+      "heldout_mlp_rmse_mV": 171.15917788311538,
+      "known_rslow_overlap": false,
+      "known_capacity_overlap": false,
+      "rslow_config_byte_352_consumed": false,
+      "joint_exploratory_rmse_mV": 150.85375678387476,
+      "alium_max_absolute_error_mV": 494.87499999999994,
+      "mlp_max_absolute_error_mV": 395.84375000000006
+    }
+  },
+  "interpretation": [
+    "Each selected Alium hypothesis was applied to MLP with exactly the same encoding, offset, degree, word stride, coefficient order, SOC coordinate and output scale.",
+    "The training minimum at offset 406 interprets the known nominal-capacity word at 412 as a polynomial constant, so its physical OCV interpretation conflicts with an already-mapped field.",
+    "The unconstrained training minimum already leaves large residuals, and held-out MLP increases them.",
+    "The exploratory joint ranking uses both profiles for selection and therefore is not an independent held-out validation.",
+    "The scan rejects only its bounded single-polynomial family. Piecewise, compressed, derivative, delta-coded or noncontiguous layouts outside the stated strides remain unresolved.",
+    "No physical BN61 model error follows from these reference-profile residuals."
+  ],
+  "safe_to_flash": false,
+  "gen4_profile_emitted": false,
+  "date": "2026-12-03",
+  "reproduction": "Requires Python with NumPy. Download the pinned inputs with the file names recorded in the source audit, then run python tools/probe_gen4_single_polynomial.py --root reference-folder --output -",
+  "validation": "Vector and scalar numeric decoders compared for all 65536 words in each source format, explicit polynomial-order checks, source hashes and known-capacity false-positive placement verified",
+  "source_urls": {
+    "alium_qg": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/7455841d61dc4601b1c6f37deea90c881d785d72/arch/arm64/boot/dts/qcom/qg-batterydata-alium-3600mah.dtsi",
+    "alium_gen4": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/4f30ff4bf5c6f2c4ff58347cea083249f15ef721/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+    "mlp_qg": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/27aea4a8373b3443b70bc9f2ed26adaa57dfbb3d/arch/arm64/boot/dts/qcom/qg-batterydata-mlp466076-3200mah.dtsi",
+    "mlp_gen4": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/1b0169fd008131dbc4c1c7fffb488ef269812602/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-mlp466076-3250mah.dtsi"
+  }
+}
