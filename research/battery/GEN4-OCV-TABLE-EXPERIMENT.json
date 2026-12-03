@@ -1,0 +1,175 @@
+{
+  "schema": "gen4-ocv-table-probe-v1",
+  "sources": {
+    "alium": {
+      "qg_file": "paired-alium-qg-jun15.dtsi",
+      "qg_sha256": "bce1026060c18a71c3afb474ec35923cb628cb57d3b7dfa219375ef9cebc644a",
+      "gen4_file": "paired-alium-gen4-jun15.dtsi",
+      "gen4_sha256": "329cc9435d7fd89cbb4e34f0440c2b22513ab87b51094e8e964b5d2efeeabe92",
+      "gen4_payload_sha256": "05744475a7110e695d68a4fac2d9675dbd4cd472856b2fd16eac08b5cbc4f13e",
+      "qg_url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/7455841d61dc4601b1c6f37deea90c881d785d72/arch/arm64/boot/dts/qcom/qg-batterydata-alium-3600mah.dtsi",
+      "gen4_url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/4f30ff4bf5c6f2c4ff58347cea083249f15ef721/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-alium-3600mah.dtsi"
+    },
+    "mlp": {
+      "qg_file": "paired-mlp-qg-sept28.dtsi",
+      "qg_sha256": "b944209546a61332993ec2be2c62ff8f8e8c2da91446a67eb58a4d1e2313ae4f",
+      "gen4_file": "paired-mlp-gen4-sept24.dtsi",
+      "gen4_sha256": "49b22065bbe37d765f164c9d8fe8269a53e7731b6ea95147e1fa2a0555c1afc8",
+      "gen4_payload_sha256": "8591509835b587821d03545e3a0642616068b27fb7988ed4f755ec34123de95e",
+      "qg_url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/27aea4a8373b3443b70bc9f2ed26adaa57dfbb3d/arch/arm64/boot/dts/qcom/qg-batterydata-mlp466076-3200mah.dtsi",
+      "gen4_url": "https://github.com/LineageOS/android_kernel_xiaomi_surya/blob/1b0169fd008131dbc4c1c7fffb488ef269812602/arch/arm64/boot/dts/qcom/fg-gen4-batterydata-mlp466076-3250mah.dtsi"
+    }
+  },
+  "scope": {
+    "temperature_C": 25,
+    "hypothesis": "Evenly spaced SOC knots, linear interpolation, fixed scales and no fitted terms",
+    "shape_filter": "Nondecreasing with distinct endpoints between 2400 and 4600 mV; search filter only",
+    "point_counts": [
+      8,
+      11,
+      16,
+      21,
+      32,
+      51
+    ],
+    "word_scales_mV": [
+      0.1,
+      0.244141,
+      0.488282,
+      1
+    ],
+    "byte_scales_mV": [
+      0.244141,
+      0.488282,
+      1,
+      2,
+      4,
+      8,
+      10
+    ],
+    "excluded_offsets": [
+      26,
+      27,
+      28,
+      29,
+      352,
+      412,
+      413
+    ],
+    "validation": "MLP uses the unchanged layout selected on Alium; its source characterization dates differ by four days"
+  },
+  "counts": {
+    "absolute_u16": {
+      "tested": 28864,
+      "plausible_alium": 0,
+      "plausible_both": 0
+    },
+    "anchored_u8": {
+      "tested": 230272,
+      "plausible_alium": 0,
+      "plausible_both": 0
+    },
+    "delta_u8": {
+      "tested": 230272,
+      "plausible_alium": 4314,
+      "plausible_both": 1749
+    },
+    "delta_i8": {
+      "tested": 230272,
+      "plausible_alium": 1797,
+      "plausible_both": 657
+    }
+  },
+  "selected_on_alium_only": {
+    "pc-temp-v1-lut": {
+      "model": "delta_u8",
+      "byte_offset": 325,
+      "knots": 21,
+      "word_byte_order": "little",
+      "word_scale_mV": 0.1,
+      "byte_scale_mV": 0.488282,
+      "reverse_soc_order": false,
+      "alium": {
+        "rmse_mV": 91.13624734171033,
+        "max_absolute_error_mV": 584
+      },
+      "mlp": {
+        "rmse_mV": 2097.70955890439,
+        "max_absolute_error_mV": 2657.6000000000004
+      },
+      "mlp_passes_shape_filter": false,
+      "joint_rmse_mV": 1484.7038777309062
+    },
+    "pc-temp-v2-lut": {
+      "model": "delta_u8",
+      "byte_offset": 197,
+      "knots": 8,
+      "word_byte_order": "big",
+      "word_scale_mV": 0.1,
+      "byte_scale_mV": 1,
+      "reverse_soc_order": false,
+      "alium": {
+        "rmse_mV": 114.18389644403827,
+        "max_absolute_error_mV": 619
+      },
+      "mlp": {
+        "rmse_mV": 115.35674511983622,
+        "max_absolute_error_mV": 390.4000000000001
+      },
+      "mlp_passes_shape_filter": true,
+      "joint_rmse_mV": 114.77181895349074
+    }
+  },
+  "selected_on_both_exploratory": {
+    "pc-temp-v1-lut": {
+      "model": "delta_u8",
+      "byte_offset": 362,
+      "knots": 8,
+      "word_byte_order": "little",
+      "word_scale_mV": 0.488282,
+      "byte_scale_mV": 1,
+      "reverse_soc_order": false,
+      "alium": {
+        "rmse_mV": 101.88641287248777,
+        "max_absolute_error_mV": 597.1734940000001
+      },
+      "mlp": {
+        "rmse_mV": 106.12569474525357,
+        "max_absolute_error_mV": 597.6617759999999
+      },
+      "mlp_passes_shape_filter": true,
+      "joint_rmse_mV": 104.02765068284917
+    },
+    "pc-temp-v2-lut": {
+      "model": "delta_u8",
+      "byte_offset": 197,
+      "knots": 8,
+      "word_byte_order": "big",
+      "word_scale_mV": 0.1,
+      "byte_scale_mV": 1,
+      "reverse_soc_order": false,
+      "alium": {
+        "rmse_mV": 114.18389644403827,
+        "max_absolute_error_mV": 619
+      },
+      "mlp": {
+        "rmse_mV": 115.35674511983622,
+        "max_absolute_error_mV": 390.4000000000001
+      },
+      "mlp_passes_shape_filter": true,
+      "joint_rmse_mV": 114.77181895349074
+    }
+  },
+  "gen4_profile_emitted": false,
+  "safe_to_flash": false,
+  "verification": {
+    "fixture_checks": "Known absolute/offset/delta synthetic sequences, both byte orders, signed delta, interpolation and shape rejection",
+    "repeated_report_equal": true,
+    "python_version": "3.11.9",
+    "script_sha256": "d1314860179b3a4c91494cdc844c329871cd2dbd3cb822b16a3b92096bcb94af",
+    "stdout_sha256": "e94f998ce0432571bcd0d776a2f0ae0e85f00147291460e4e9dc1c344c8d12d1"
+  },
+  "date": "2026-12-03",
+  "command": "python tools/probe_gen4_ocv_tables.py reference-folder",
+  "interpretation": "The tested uniformly spaced absolute, offset and byte-delta representations do not yield a precise reconstruction of these public reference curves. The result does not establish a BN61 error bound or rule out nonuniform grids and other coding."
+}
