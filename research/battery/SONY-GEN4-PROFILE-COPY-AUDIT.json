@@ -1,0 +1,310 @@
+{
+  "schema": "sony-community-gen4-capacity-copy-audit-v1",
+  "date": "2026-12-03",
+  "sources": {
+    "origin_pdx203.dts": {
+      "url": "https://github.com/lzghzr/mark2_4500/blob/8f85f6ab81c3a406f100d961fbac235983c97ea0/dts/origin_pdx203.dts",
+      "git_blob": "8fb724645042aaa761b7117cbebce1834de8a71a",
+      "sha256": "c4c3de39edc25cccecaeabbcdfaf08d66a968d49a6152d8e6127ff1875c804ff"
+    },
+    "overlay_pdx203.dts": {
+      "url": "https://github.com/lzghzr/mark2_4500/blob/8f85f6ab81c3a406f100d961fbac235983c97ea0/dts/overlay_pdx203.dts",
+      "git_blob": "e82ed3947374b9e10c97d005333b3f07f16e91f4",
+      "sha256": "33535497e7046cacab294990026abc8b9f2d8b62ba1e2d90446db104c3b0d125"
+    },
+    "origin_pdx206.dts": {
+      "url": "https://github.com/lzghzr/mark2_4500/blob/8f85f6ab81c3a406f100d961fbac235983c97ea0/dts/origin_pdx206.dts",
+      "git_blob": "000bdb8549c9af8bfde29ce3927a23e6afbe0ab7",
+      "sha256": "510906c1814c4ddea6e76d84c3895b0ec071040bac01416e2eab62ee76070cd3"
+    },
+    "overlay_pdx206.dts": {
+      "url": "https://github.com/lzghzr/mark2_4500/blob/8f85f6ab81c3a406f100d961fbac235983c97ea0/dts/overlay_pdx206.dts",
+      "git_blob": "253e0067dbe56fd1825a1b8c5bf9fc1ea0181ed1",
+      "sha256": "825a723428550008334a1f3e56a1c298f997e9c05750dab327c695a24fccce74"
+    },
+    "primary_pdx203.dtsi": {
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx203-tdk-4400mv.dtsi",
+      "git_blob": "1dafa76c08ff653b93e8831c3dadb4916bd39401",
+      "sha256": "5aff7e01dec3410e2fcc36b9b0a6979e31723c69885c6025d00a068f27f695a2"
+    },
+    "primary_pdx206.dtsi": {
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/fg-gen4-batterydata-pdx206-tdk-4400mv.dtsi",
+      "git_blob": "e3e1a601df096bcd049bde05872d01b05b3dba25",
+      "sha256": "3706a7b39836a74385e13f8b37e450f13f9449a1c2792dbd2e77325696b9f6c5"
+    },
+    "primary_qg_pdx213.dtsi": {
+      "url": "https://github.com/sonyxperiadev/kernel/blob/fc22b9b3cd047f42b7a01692a6e724a65164e919/arch/arm64/boot/dts/somc/qg-batterydata-pdx213-tdk-4450mv.dtsi",
+      "git_blob": "a40b488147aa6d32a89a5b552677c76de93807cc",
+      "sha256": "01f499e230df383a4989feff60a7f74b9cd3ce899fdf4dcc86232503db15bf48"
+    }
+  },
+  "primary_4400mV_profile_matches": {
+    "pdx203": {
+      "voltage_mV": 4400,
+      "all_416_bytes_identical": true,
+      "payload_sha256": "a87128ac5246d02c3b9d0009d372e8d9b840866413b73f4558b7df0674532b77"
+    },
+    "pdx206": {
+      "voltage_mV": 4400,
+      "all_416_bytes_identical": true,
+      "payload_sha256": "2815828dd43c1f65fb46e603ae1235c8ba158b829a1e0ad6f2d986dce15ea47e"
+    }
+  },
+  "comparisons": [
+    {
+      "before_source": "origin_pdx203.dts",
+      "after_source": "overlay_pdx206.dts",
+      "voltage_name_mV": 4400,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "e584a953d200855a5a858876efaa9efc1eb64d3c73ddb5b48c688db5d9ceeebf",
+      "before_payload_sha256": "a87128ac5246d02c3b9d0009d372e8d9b840866413b73f4558b7df0674532b77",
+      "after_payload_sha256": "6e3c72dac2e4b064b81cfdffa19d555045375983264466a2b33facfaa02cd3d4",
+      "before_capacity_word_mAh": 3999,
+      "after_capacity_word_mAh": 4529,
+      "before_declared_mAh": 3976,
+      "after_declared_mAh": 4468,
+      "before_label": "1319-9997",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx203.dts",
+      "after_source": "overlay_pdx206.dts",
+      "voltage_name_mV": 4370,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "5c3770aae8399f1b87d824619b3c9347da861e67515b2e2ca84f365650a99395",
+      "before_payload_sha256": "c9176e22ce24ec7d5c09b19d8f3c57502d8a4cf653556b7102920cf93bc94efb",
+      "after_payload_sha256": "07a199899eb00fade5aa9ec0a6ea0763d284dbcfc77da8b6a33e27478d9e6be5",
+      "before_capacity_word_mAh": 3925,
+      "after_capacity_word_mAh": 4424,
+      "before_declared_mAh": 3912,
+      "after_declared_mAh": 4375,
+      "before_label": "1319-9997",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx203.dts",
+      "after_source": "overlay_pdx206.dts",
+      "voltage_name_mV": 4340,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "e5a2e30ac0ecc4b3c67da3e8bccf8bbdb03097f97fd30e4e246ad88cf405046d",
+      "before_payload_sha256": "613cb4684246acb6621a54397e4129f02187e78b619d1c4b87fb8ee2eb2ee6d3",
+      "after_payload_sha256": "c408dc5123bf229d2baf4745bc46a7c4156189078314add95abd041f0576a55f",
+      "before_capacity_word_mAh": 3853,
+      "after_capacity_word_mAh": 4372,
+      "before_declared_mAh": 3785,
+      "after_declared_mAh": 4314,
+      "before_label": "1319-9997",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx203.dts",
+      "after_source": "overlay_pdx206.dts",
+      "voltage_name_mV": 4300,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "4f79ce81b25263a324e5e50ad7afe3b248c382fd634f4bc2d270e6edbb34b684",
+      "before_payload_sha256": "9bfa380a19652f80783dbdbf01143f0b909a5145cfb2b1dab22abc85d1e73fb3",
+      "after_payload_sha256": "e3b4aa8e1a4763989474bf60770548d27b225a6a670ff4ac73c4aebe335cdb05",
+      "before_capacity_word_mAh": 3722,
+      "after_capacity_word_mAh": 4223,
+      "before_declared_mAh": 3654,
+      "after_declared_mAh": 4221,
+      "before_label": "1319-9997",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx203.dts",
+      "after_source": "overlay_pdx206.dts",
+      "voltage_name_mV": 4250,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "3acac832af29266dd371804476de3bb7a90e321e55ea06ef0582c0ca189d011f",
+      "before_payload_sha256": "974614eb592070a35a9d62230a8c2a6a604ed3cce5c26d1c34dc51d0a3d87fc8",
+      "after_payload_sha256": "11889430656ef1c4d1aa603daca6941d0b8e0b69b7361ba8e2a0bf4d5585f796",
+      "before_capacity_word_mAh": 3557,
+      "after_capacity_word_mAh": 4047,
+      "before_declared_mAh": 3495,
+      "after_declared_mAh": 4129,
+      "before_label": "1319-9997",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx203.dts",
+      "after_source": "overlay_pdx206.dts",
+      "voltage_name_mV": 4200,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "f5161ccfed3f4fce25ef2b50128002221d0789f5204eb43c4c475e29faa3f0e3",
+      "before_payload_sha256": "db61474408f4bfec854262a81fabd7039d2d3fa729b92e530f699accecb3e94d",
+      "after_payload_sha256": "998e17d5d32086a00290b0d4bdc31b1d8738061f3283c6f19becf5533706e3d8",
+      "before_capacity_word_mAh": 3369,
+      "after_capacity_word_mAh": 3947,
+      "before_declared_mAh": 3336,
+      "after_declared_mAh": 4005,
+      "before_label": "1319-9997",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx206.dts",
+      "after_source": "overlay_pdx203.dts",
+      "voltage_name_mV": 4400,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "16a2d8462f66055c98a9b3241c4b386db65e5c34c998af9659be64a51adc3b45",
+      "before_payload_sha256": "2815828dd43c1f65fb46e603ae1235c8ba158b829a1e0ad6f2d986dce15ea47e",
+      "after_payload_sha256": "2aba0e810aabc96a97609cba3f6be771068ccf897a4967f9b05aed76585ce8f4",
+      "before_capacity_word_mAh": 4021,
+      "after_capacity_word_mAh": 4529,
+      "before_declared_mAh": 3976,
+      "after_declared_mAh": 4468,
+      "before_label": "1319-9998",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx206.dts",
+      "after_source": "overlay_pdx203.dts",
+      "voltage_name_mV": 4370,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "cd71743f5ecb178faac83a2d6c5bb16e1f168612ba2b4999cb4825b1bf45d90b",
+      "before_payload_sha256": "dfc21380b4a12a66e1492f47807285395f3950cf29ee6291b399b3377cde5440",
+      "after_payload_sha256": "20814cc338eb4625854e453ed0daa2fc5de7cc8dc3f9b1bc2682fab3923de48f",
+      "before_capacity_word_mAh": 3921,
+      "after_capacity_word_mAh": 4424,
+      "before_declared_mAh": 3880,
+      "after_declared_mAh": 4375,
+      "before_label": "1319-9998",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx206.dts",
+      "after_source": "overlay_pdx203.dts",
+      "voltage_name_mV": 4340,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "e3674f93c6e55bfa02d9377e80c18098513832bc51b5785536b5ed825b8060b1",
+      "before_payload_sha256": "173ffda21661060e4673258cf1cbaabf22bd45d7a98fb8d6d78108ee929f88ca",
+      "after_payload_sha256": "89d7b290190c8f05bded11e23c837236ebeecef8d10c7be3c686f406eaea68cf",
+      "before_capacity_word_mAh": 3835,
+      "after_capacity_word_mAh": 4372,
+      "before_declared_mAh": 3785,
+      "after_declared_mAh": 4314,
+      "before_label": "1319-9998",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx206.dts",
+      "after_source": "overlay_pdx203.dts",
+      "voltage_name_mV": 4300,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "4fe8d6c13b6a3f2556436814ecb65af1ae99ae1a1e7f2d8892eb351adbdb5bef",
+      "before_payload_sha256": "9af004f745834108f1dd4123289f698067e0ae4c0884e429c4d6b5a2e1b2858f",
+      "after_payload_sha256": "ec1a1d12981106237cc83b85022ac2bfae7087a0fbba3d835322ddf5c98868a3",
+      "before_capacity_word_mAh": 3719,
+      "after_capacity_word_mAh": 4223,
+      "before_declared_mAh": 3654,
+      "after_declared_mAh": 4221,
+      "before_label": "1319-9998",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx206.dts",
+      "after_source": "overlay_pdx203.dts",
+      "voltage_name_mV": 4250,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "9b018a7ab98747f66ff3ce51f531be2a36e157ecb67f4cad7252a8487c433de6",
+      "before_payload_sha256": "cf5697b2e3296e2f44acc4675d16b148ccdcc2db7287e182983aa4e955b75b29",
+      "after_payload_sha256": "34189bcaa6cb15a41ee61eaf6bcfe409659c81ec57667e38ad04337fc4f93137",
+      "before_capacity_word_mAh": 3556,
+      "after_capacity_word_mAh": 4047,
+      "before_declared_mAh": 3495,
+      "after_declared_mAh": 4129,
+      "before_label": "1319-9998",
+      "after_label": "100977811"
+    },
+    {
+      "before_source": "origin_pdx206.dts",
+      "after_source": "overlay_pdx203.dts",
+      "voltage_name_mV": 4200,
+      "profile_bytes": 416,
+      "different_offsets": [
+        412,
+        413
+      ],
+      "first_412_bytes_identical": true,
+      "first_412_sha256": "97e9eef74349a3bf7f36348c0693be522c503d95c9088142c360a874d4039f7f",
+      "before_payload_sha256": "d6ce64f90d3d2f74281233a148e6412de502d6239d4af25c4cab570d64a5188c",
+      "after_payload_sha256": "ecaf74c814ebd2302b9c7b469dbb81e43b1986a0c118b8b5864be0dfda68ef42",
+      "before_capacity_word_mAh": 3390,
+      "after_capacity_word_mAh": 3947,
+      "before_declared_mAh": 3336,
+      "after_declared_mAh": 4005,
+      "before_label": "1319-9998",
+      "after_label": "100977811"
+    }
+  ],
+  "checks": {
+    "source_git_blobs_verified": 7,
+    "comparisons_checked": 12,
+    "all_changes_confined_to_capacity_word": true,
+    "dtsi_416_byte_length_verified": true
+  },
+  "interpretation": [
+    "The community module swaps the two original Gen4 profile families and edits the nominal-capacity word at offsets 412-413.",
+    "These edits preserve the first 412 bytes in every tested voltage-named profile.",
+    "The changed label and capacity do not provide evidence of fitting a new OCV or impedance curve.",
+    "The primary Sony QG PDX213 Licht profile has rated 4468 mAh and FCC1=4529 mAh/FCC2=4533 mAh at 25 C. The module uses the same label suffix and capacity values but its Gen4 payload prefix copies a different original Sony family.",
+    "Only the 4400 mV origin samples were matched directly to pinned Sony sources in this audit. Other voltage variants are community-source records here."
+  ],
+  "gen4_profile_emitted": false,
+  "safe_to_flash": false
+}
