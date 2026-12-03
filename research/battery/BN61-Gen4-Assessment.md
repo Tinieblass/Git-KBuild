@@ -564,3 +564,22 @@ O [programa](../../tools/probe_gen4_ocv_tables.py) e o [resultado con hashes](GE
 | V2 | 114,2 mV | 115,4 mV | 390,4 mV |
 
 As táboas de valores absolutos e as de desprazamento respecto dunha base non superaron o filtro de forma en Alium. Os mellores incrementos de V1 tampouco superaron ese filtro en MLP. A selección conxunta exploratoria dá 104,0 mV (V1) e 114,8 mV (V2), usando ambas as referencias para escoller. Os controis de decodificación con secuencias coñecidas e a repetición do informe pasaron. O resultado descarta esta familia de táboas equidistantes como reconstrución precisa das curvas publicadas. Os erros pertencen ás hipóteses e referencias do ensaio. O erro do pack BN61 segue por medir.
+
+### 1B · Revisión de exportacións Gen4 (2026-12-03)
+
+Comparei 24 instantáneas de fontes fixadas por commit (22 blobs Git e 18 perfís distintos) en 18 pares. O [comparador](../../tools/compare_gen4_source_pairs.py) verificou a identidade Git das fontes e os checksums dos perfís. O [informe](GEN4-SOURCE-PAIR-AUDIT.json) inclúe os SHA-256, as referencias de orixe e o comando de reprodución. A segunda execución devolveu os mesmos bytes no informe.
+
+| Par | Bytes distintos de 416 | Resultado |
+|---|---:|---|
+| Alium 7 feb. → 15 xuño de 2018 | 28 | Cambios na primeira parte do perfil e en Rslow. Tamén varían a versión da ferramenta e outros metadatos. |
+| Alium 15 xuño → 6 ago. de 2018 | 35 | Só cambian os bytes 2–55 (posicións contadas desde cero), nas palabras SRAM 66–69, 71–76 e 84–92. Os bytes 56–415, a palabra de capacidade (3588 mAh) e o Rslow normal coinciden. Cambian a versión de PM855GUI e o metadato de Rslow en frío. |
+| Alium 6 ago. → 24 set. de 2018 | 151 | A mesma versión de PM855GUI (1.0.0.10) modifica de novo esas zonas e outras adicionais. Coinciden os bytes 324–415. |
+| Alium, dous cambios documentados de JEITA e política de carga | 0 en ambos | Controis negativos. Cambia a configuración no DTSI e mantense íntegro o perfil. |
+| MLP 27 mar. → 24 set. de 2018 | 301 | Mudan a ferramenta e a capacidade codificada. |
+| Sony OEM pdx203 e pdx206, niveis de envellecemento contiguos | 242–272 | Dez comparacións. Cada paso combina cambios de caracterización e parámetros do perfil. |
+
+Qualcomm documenta que os 24 primeiros bytes iniciais serven para recoñecer o perfil cargado, porque outras palabras poden cambiar despois da carga. A documentación revisada non identifica unha rexión OCV neses primeiros bytes. [Cambio no driver de identificación do perfil](https://github.com/LineageOS/android_kernel_xiaomi_surya/commit/308cb81a9a9501dcc9c60b0f3665e305e4b8e6f9).
+
+Hai tamén catro coincidencias exactas entre exportacións PM855GUI en `BATTERY.PROVISION` e DTSI de Linux. En Alium (24 set. 2018), McNair/MLP (21 xan. 2019), Ascent (28 feb. 2019) e ATL (14 maio 2019) coinciden os 414 bytes do perfil. O DTSI leva os dous bytes finais a cero e o checksum coincide en cada par. A coincidencia McNair/MLP acredita a identidade dos bytes deses ficheiros. [Comparación UEFI/Linux con fontes e hashes](GEN4-UEFI-TRANSPORT-AUDIT.json).
+
+**Estado 1B**. O par Alium de xuño–agosto localiza tres zonas sensibles á revisión, con cambios en máis dunha variable. A busca en fontes públicas revisadas segue sen un mapa oficial de OCV nin un par co cambio de entrada illado. Para pechar o punto fan falta o ficheiro de caracterización base, dúas exportacións idénticas que demostren a repetibilidade e unha exportación coa mesma ferramenta e un único cambio OCV coñecido. Reservar unha segunda variación coñecida para verificar a posición e a escala. Todos estes ensaios son de ficheiros en PC.
