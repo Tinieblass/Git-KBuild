@@ -33,12 +33,16 @@ def qg_tables(text):
                            "soc": [p[0] for p in pairs], "ocv_V": [p[1] for p in pairs]})
     if not output:
         raise ValueError("No QG OCV tables were found")
-    if not output:
-        raise ValueError("No supported QG OCV tables found")
     return output
 
 
 def decode(word, convention):
+    """Evaluate source numeric formats as real values.
+
+    Assigning volts to these values as Gen4 curve coefficients is an
+    experimental assumption. The cited Gen4 driver does not call the
+    generic fg_float_decode function for its profile bytes.
+    """
     if convention == "legacy_sign_magnitude_implicit_one":
         return (-1 if word & 0x400 else 1) * (1 + (word & 0x3ff) / 1024) * 2 ** ((word >> 11) - 15)
     exponent = word >> 11
