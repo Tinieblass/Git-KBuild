@@ -1,0 +1,137 @@
+{
+  "all_expected_outcomes_matched": true,
+  "charge_decision": "STOP_NO_PROFILE_NO_CHARGE",
+  "charging_test_authorized": false,
+  "device_access": false,
+  "flashable_output_created": false,
+  "historical_telemetry": {
+    "difference_uV": 48523,
+    "module_state_at_capture": "UNKNOWN",
+    "physical_overvoltage": "UNVERIFIED",
+    "printed_limit_uV": 4450000,
+    "reported_voltage_uV": 4498523,
+    "status": "SAFETY_HOLD_REPORTED_ONLY",
+    "usable_as_clean_baseline": false
+  },
+  "label": {
+    "brand": "NOHON",
+    "image_sha256": "d811632301ea906138fdeb6d7cfaf1d8bb45f6da3270ef0ba23638f5460fed21",
+    "local_image_sha256_verified": true,
+    "nominal_voltage_uV": 3870000,
+    "pack_marking": "BN61",
+    "printed_charge_limit_uV": 4450000,
+    "product": "XM-X3",
+    "rated_capacity_mAh": 5850,
+    "source": "User identifies product pictured as the model purchased; exact specimen lot not verified.",
+    "source_record": "https://github.com/Tinieblass/Git-KBuild/blob/af6ba1816a3b556dc8567189896f4ac8851342c8/research/battery/BN61-Gen4-Assessment.md#etiqueta-nohon-xm-x3-bn61-2026-12-03",
+    "typical_capacity_mAh": 6000
+  },
+  "original_case_count": 12,
+  "original_cases_passed": 12,
+  "real_terminal_measurement": "PENDING",
+  "reference_word23_result": {
+    "cell_limit_or_charger_fv": "NOT_ESTABLISHED",
+    "ffc": {
+      "little_endian": "D7 47",
+      "raw_u16": 18391,
+      "requested_mV": 4490,
+      "roundtrip_uV": 4489997
+    },
+    "normal": {
+      "little_endian": "0A 47",
+      "raw_u16": 18186,
+      "requested_mV": 4440,
+      "roundtrip_uV": 4439948
+    }
+  },
+  "terminal_controls_synthetic": [
+    {
+      "expected": "AT_OR_BELOW_LIMIT_AT_RECORDED_POINT",
+      "id": "UPPER_BELOW_LIMIT",
+      "limit_uV": 4450000,
+      "lower_uV": 4447000,
+      "matches": true,
+      "status": "AT_OR_BELOW_LIMIT_AT_RECORDED_POINT",
+      "upper_uV": 4449000
+    },
+    {
+      "expected": "AT_OR_BELOW_LIMIT_AT_RECORDED_POINT",
+      "id": "UPPER_EQUALS_LIMIT",
+      "limit_uV": 4450000,
+      "lower_uV": 4448000,
+      "matches": true,
+      "status": "AT_OR_BELOW_LIMIT_AT_RECORDED_POINT",
+      "upper_uV": 4450000
+    },
+    {
+      "expected": "INCONCLUSIVE_UNCERTAINTY_OVERLAPS_LIMIT",
+      "id": "INTERVAL_CROSSES_LIMIT",
+      "limit_uV": 4450000,
+      "lower_uV": 4449000,
+      "matches": true,
+      "status": "INCONCLUSIVE_UNCERTAINTY_OVERLAPS_LIMIT",
+      "upper_uV": 4451000
+    },
+    {
+      "expected": "INCONCLUSIVE_UNCERTAINTY_OVERLAPS_LIMIT",
+      "id": "LOWER_EQUALS_LIMIT",
+      "limit_uV": 4450000,
+      "lower_uV": 4450000,
+      "matches": true,
+      "status": "INCONCLUSIVE_UNCERTAINTY_OVERLAPS_LIMIT",
+      "upper_uV": 4452000
+    },
+    {
+      "expected": "ABOVE_LIMIT_AT_RECORDED_POINT",
+      "id": "LOWER_ABOVE_LIMIT",
+      "limit_uV": 4450000,
+      "lower_uV": 4450001,
+      "matches": true,
+      "status": "ABOVE_LIMIT_AT_RECORDED_POINT",
+      "upper_uV": 4452001
+    },
+    {
+      "expected": "INVALID_TERMINAL_EVIDENCE",
+      "id": "UNCERTAINTY_MISSING",
+      "matches": true,
+      "status": "INVALID_TERMINAL_EVIDENCE"
+    },
+    {
+      "expected": "INVALID_TERMINAL_EVIDENCE",
+      "id": "UNCERTAINTY_ZERO",
+      "matches": true,
+      "status": "INVALID_TERMINAL_EVIDENCE"
+    },
+    {
+      "expected": "INVALID_TERMINAL_EVIDENCE",
+      "id": "UNCERTAINTY_WRONG_TYPE",
+      "matches": true,
+      "status": "INVALID_TERMINAL_EVIDENCE"
+    },
+    {
+      "expected": "BLOCKED_TERMINAL_EVIDENCE",
+      "id": "LABEL_ONLY",
+      "matches": true,
+      "status": "BLOCKED_TERMINAL_EVIDENCE"
+    },
+    {
+      "expected": "BLOCKED_TERMINAL_EVIDENCE",
+      "id": "PACK_ID_UNVERIFIED",
+      "matches": true,
+      "status": "BLOCKED_TERMINAL_EVIDENCE"
+    },
+    {
+      "expected": "BLOCKED_TERMINAL_EVIDENCE",
+      "id": "NOT_PHYSICAL_TERMINALS",
+      "matches": true,
+      "status": "BLOCKED_TERMINAL_EVIDENCE"
+    },
+    {
+      "expected": "BLOCKED_TERMINAL_EVIDENCE",
+      "id": "ATTESTATION_WRONG_TYPE",
+      "matches": true,
+      "status": "BLOCKED_TERMINAL_EVIDENCE"
+    }
+  ]
+}
+
