@@ -1,0 +1,151 @@
+{
+  "sources": [
+    {
+      "file": "UEFI-BATTERY.PROVISION",
+      "url": "https://github.com/SwedMlite/BOOT.XF.3.3/blob/55ff7c1920ccf084951b2770d46ffcbe8917864f/QcomPkg/Drivers/QcomChargerDxe/BATTERY.PROVISION",
+      "git_blob": "0fa28eacc471caca7b58e0bfd3772ced89d30b83",
+      "sha256": "41e8b47cee9ff5d5c5a892f7bb225c2b16296bc511462f1dd06abfa833dc5080",
+      "exact_git_blob_match": true
+    },
+    {
+      "file": "Gen4-alium-3600mah.dtsi",
+      "url": "https://github.com/PocoF3Releases/kernel_xiaomi_sm8250/blob/e26284f541876a3f3f9611740db500f00c7f3aea/arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+      "git_blob": "6bc75d9e97978a8458c16decf6273d2b1eef0b81",
+      "sha256": "c17c34a3ff202a0348a987f4a922264ed5ba7fa526cb29e2bc40578c6d7afb6b",
+      "exact_git_blob_match": true
+    },
+    {
+      "file": "Gen4-mlp466274-3650mah.dtsi",
+      "url": "https://github.com/PocoF3Releases/kernel_xiaomi_sm8250/blob/e26284f541876a3f3f9611740db500f00c7f3aea/arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-mlp466274-3650mah.dtsi",
+      "git_blob": "5c82394242a1813c821b1feea512b16bdf741e8b",
+      "sha256": "cc3eb8dec07d25afb83606b808ed0838786877e49bbac57563f60fc2c312e289",
+      "exact_git_blob_match": true
+    },
+    {
+      "file": "Gen4-ascent-3450mah.dtsi",
+      "url": "https://github.com/PocoF3Releases/kernel_xiaomi_sm8250/blob/e26284f541876a3f3f9611740db500f00c7f3aea/arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-ascent-3450mah.dtsi",
+      "git_blob": "5c8618c9dc9c1a2a1f2849730affb446b564675b",
+      "sha256": "ecb3c6fb9e318576b18efcdcacaac9936c2e6bf368ab937a001dabce67c8fe85",
+      "exact_git_blob_match": true
+    },
+    {
+      "file": "Gen4-atl466274-3650mah.dtsi",
+      "url": "https://github.com/PocoF3Releases/kernel_xiaomi_sm8250/blob/e26284f541876a3f3f9611740db500f00c7f3aea/arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-atl466274-3650mah.dtsi",
+      "git_blob": "f5e78e3a31d34ba2e695a3c753f70486fb21ed1e",
+      "sha256": "8d68435e364b720184c5cc8f9b7948b83d9310283bdb5d060c90acd0336abe5e",
+      "exact_git_blob_match": true
+    }
+  ],
+  "records": [
+    {
+      "uefi_battery_name": "Alium_860_89032_0000_3600mAh_averaged_MasterSlave_Sept24th2018",
+      "uefi_export_timestamp_as_written": "9/28/2018 11:09:21 AM",
+      "uefi_gui_version": "PM855GUI - 1.0.0.10",
+      "uefi_nominal_capacity_mAh": 3600,
+      "uefi_battery_id_ohm": 107000,
+      "linux_source": {
+        "file": "Gen4-alium-3600mah.dtsi",
+        "url": "https://github.com/PocoF3Releases/kernel_xiaomi_sm8250/blob/e26284f541876a3f3f9611740db500f00c7f3aea/arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-alium-3600mah.dtsi",
+        "git_blob": "6bc75d9e97978a8458c16decf6273d2b1eef0b81",
+        "sha256": "c17c34a3ff202a0348a987f4a922264ed5ba7fa526cb29e2bc40578c6d7afb6b",
+        "exact_git_blob_match": true
+      },
+      "linux_battery_name": "alium_860_89032_0000_3600mah_sept24th2018",
+      "linux_battery_id_kohm": 107,
+      "profile_414_sha256": "ac668f851e68155dbae472bd9612eae88915cfe81af80d8f03218fd6fdc5da00",
+      "linux_payload_416_sha256": "06a76fffa9b71e9fea3a5d7f9762e586dd565159163c5134b6fbeb1430091b8a",
+      "identical_core_bytes": 414,
+      "differing_core_bytes": 0,
+      "linux_trailing_bytes": "0000",
+      "checksum_hex": "1538",
+      "checksum_matches_export_and_dtsi": true,
+      "internal_capacity_word_mAh": 3588
+    },
+    {
+      "uefi_battery_name": "QRD8250mcnair_3650mAh_averaged_MasterSlave_Jan21st2019",
+      "uefi_export_timestamp_as_written": "1/22/2019 11:50:57 AM",
+      "uefi_gui_version": "PM855GUI - 1.0.0.13",
+      "uefi_nominal_capacity_mAh": 3650,
+      "uefi_battery_id_ohm": 44200,
+      "linux_source": {
+        "file": "Gen4-mlp466274-3650mah.dtsi",
+        "url": "https://github.com/PocoF3Releases/kernel_xiaomi_sm8250/blob/e26284f541876a3f3f9611740db500f00c7f3aea/arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-mlp466274-3650mah.dtsi",
+        "git_blob": "5c82394242a1813c821b1feea512b16bdf741e8b",
+        "sha256": "cc3eb8dec07d25afb83606b808ed0838786877e49bbac57563f60fc2c312e289",
+        "exact_git_blob_match": true
+      },
+      "linux_battery_name": "mlp466274_3650mah_masterslave_jan21st2019",
+      "linux_battery_id_kohm": 44,
+      "profile_414_sha256": "45b8e599ff2f0790775bf9d65fc3620d60d8bf262bc464690c41928cb43a3849",
+      "linux_payload_416_sha256": "4ea53be13ccf298d091f20d4a99a2c0b2a3e4395186a8fd1938ae1b4f308917f",
+      "identical_core_bytes": 414,
+      "differing_core_bytes": 0,
+      "linux_trailing_bytes": "0000",
+      "checksum_hex": "393C",
+      "checksum_matches_export_and_dtsi": true,
+      "internal_capacity_word_mAh": 3625
+    },
+    {
+      "uefi_battery_name": "Ascent_wConn_3450mAh_Fresh_averaged_MasterSlave_Feb28th2019",
+      "uefi_export_timestamp_as_written": "3/1/2019 11:53:15 AM",
+      "uefi_gui_version": "PM855GUI - 1.0.0.13",
+      "uefi_nominal_capacity_mAh": 3450,
+      "uefi_battery_id_ohm": 60000,
+      "linux_source": {
+        "file": "Gen4-ascent-3450mah.dtsi",
+        "url": "https://github.com/PocoF3Releases/kernel_xiaomi_sm8250/blob/e26284f541876a3f3f9611740db500f00c7f3aea/arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-ascent-3450mah.dtsi",
+        "git_blob": "5c8618c9dc9c1a2a1f2849730affb446b564675b",
+        "sha256": "ecb3c6fb9e318576b18efcdcacaac9936c2e6bf368ab937a001dabce67c8fe85",
+        "exact_git_blob_match": true
+      },
+      "linux_battery_name": "ascent_3450mah_averaged_masterslave_feb28th2019",
+      "linux_battery_id_kohm": 60,
+      "profile_414_sha256": "6709b5dcfc4b2a15661dd2c9794efc4c6b9846aaedd7b340705db9418787aef0",
+      "linux_payload_416_sha256": "3229e498e41775a010758b7f17b787be6d9d425d19345b3e330f1eafcc60ac4d",
+      "identical_core_bytes": 414,
+      "differing_core_bytes": 0,
+      "linux_trailing_bytes": "0000",
+      "checksum_hex": "C0ED",
+      "checksum_matches_export_and_dtsi": true,
+      "internal_capacity_word_mAh": 3492
+    },
+    {
+      "uefi_battery_name": "QRD8250ATL_3650mAh_averaged_MasterSlave_May14th2019",
+      "uefi_export_timestamp_as_written": "5/14/2019 3:40:30 PM",
+      "uefi_gui_version": "PM855GUI - 1.0.0.13",
+      "uefi_nominal_capacity_mAh": 3650,
+      "uefi_battery_id_ohm": 30900,
+      "linux_source": {
+        "file": "Gen4-atl466274-3650mah.dtsi",
+        "url": "https://github.com/PocoF3Releases/kernel_xiaomi_sm8250/blob/e26284f541876a3f3f9611740db500f00c7f3aea/arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-atl466274-3650mah.dtsi",
+        "git_blob": "f5e78e3a31d34ba2e695a3c753f70486fb21ed1e",
+        "sha256": "8d68435e364b720184c5cc8f9b7948b83d9310283bdb5d060c90acd0336abe5e",
+        "exact_git_blob_match": true
+      },
+      "linux_battery_name": "ATL466274_3650mah_masterslave_may14th2019",
+      "linux_battery_id_kohm": 31,
+      "profile_414_sha256": "d2b550966ae710f2090cb7feacd157eed22764bfa158b3d98888b3498305c1a1",
+      "linux_payload_416_sha256": "e597e4be510d6ebd22934523bf606add94b20cf38330f8db9b36efd27046f3d4",
+      "identical_core_bytes": 414,
+      "differing_core_bytes": 0,
+      "linux_trailing_bytes": "0000",
+      "checksum_hex": "CC95",
+      "checksum_matches_export_and_dtsi": true,
+      "internal_capacity_word_mAh": 3655
+    }
+  ],
+  "matched_profile_count": 4,
+  "result": "4 existing PM855GUI outputs have exact 414-byte UEFI/Linux transport equivalence.",
+  "interpretation": "These are exports of different references. No documented single-variable input experiment was identified, and the transport equality does not establish a curve generator.",
+  "generator_search": {
+    "queries": [
+      "PM855GUI.exe",
+      "PM8150GUI.exe",
+      "PM855GUI OCV",
+      "BATTERY.PROVISION generator Qualcomm"
+    ],
+    "result": "No directly usable public generator or input-to-output characterization experiment identified in this bounded search."
+  },
+  "profile_emitted": false,
+  "device_access": false
+}
