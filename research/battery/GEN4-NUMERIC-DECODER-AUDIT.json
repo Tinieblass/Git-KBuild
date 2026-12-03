@@ -1,0 +1,68 @@
+{
+  "python_version": "3.11.9",
+  "compiler": "Microsoft C/C++ 19.29.30133 x64 (Visual Studio Build Tools 2019)",
+  "compiler_flags": [
+    "/W4",
+    "/O2",
+    "/TC",
+    "/D_CRT_SECURE_NO_WARNINGS"
+  ],
+  "source_provenance": {
+    "legacy": {
+      "encoding": "utf-8",
+      "sha": "0efbb92a41bdbb679060e309eeefd72e5fd8991a",
+      "display_url": "https://github.com/OnePlusOSS/android_kernel_oneplus_msm8996/blob/93238877f9e8fbbbf801f2deeebc18f54d4bdc1b/drivers/power/qpnp-fg.c",
+      "display_title": "qpnp-fg.c"
+    },
+    "current": {
+      "encoding": "utf-8",
+      "sha": "71e8765ee6053620215c84f4e4c347552a5eb487",
+      "display_url": "https://github.com/PocoF3Releases/kernel_xiaomi_sm8250/blob/e26284f541876a3f3f9611740db500f00c7f3aea/drivers/power/supply/qcom/fg-util.c",
+      "display_title": "fg-util.c"
+    },
+    "extraction": "Function bodies copied unchanged. Kernel integer type aliases, BIT, pr_debug and sign_extend32 supplied by standalone C harness.",
+    "oracle_values_unit": "Generic decoded base-unit values multiplied by 1e6. Legacy OCV caller uses microvolts. Gen4 profile curve units unestablished."
+  },
+  "checks": [
+    {
+      "format": "legacy_sign_magnitude_implicit_one",
+      "input_count": 65536,
+      "integer_source_translation_mismatch_count": 0,
+      "first_integer_mismatches": [],
+      "maximum_real_probe_vs_integer_oracle_difference_micro_units": 1.56109619140625,
+      "maximum_difference_word": "0x2BE1"
+    },
+    {
+      "format": "gen4_signed_mantissa",
+      "input_count": 65536,
+      "integer_source_translation_mismatch_count": 0,
+      "first_integer_mismatches": [],
+      "maximum_real_probe_vs_integer_oracle_difference_micro_units": 0.9998779296875,
+      "maximum_difference_word": "0xAD8E"
+    }
+  ],
+  "passed": true,
+  "scope": "All 65536 unsigned 16-bit inputs to both cited numeric decoders. This audits number representation and source rounding.",
+  "physical_unit_limit": "The generic signed decoder returns base units multiplied by 1e6. Assigning volts to a Gen4 profile coefficient remains a scan assumption without a field map. The cited legacy OCV caller uses microvolts.",
+  "findings": [
+    "The probe correctly interprets the signed 5-bit exponent and signed 11-bit mantissa of the generic source function.",
+    "The probe correctly interprets unsigned exponent with bias15, explicit sign and implicit-leading-one mantissa in the legacy function.",
+    "The real-valued probe intentionally omits integer rounding in the source functions. Differences are bounded by the exhaustive checks."
+  ],
+  "hashes": {
+    "probe_sha256": "fbd963f6340830e9a324a58cfc8d0001c8a2eb50c1ffc297718ff740dfbb36d4",
+    "audit_script_sha256": "bcff1df3f83b5a0950157578f04ba5c54e0c39f18819376360f1ae89764779b1",
+    "oracle_c_sha256": "ae8c958b85c6cf4d92190eba5dbb5ef5be4e12f35033d837dbeae55577f0cd88",
+    "oracle_executable_sha256": "dbe9de17ef598052c89b55b10cabdcaaa92ab6950b885aa913c1b259beab1179",
+    "oracle_stdout_sha256": "3f26cf4060d9cbbcfa8f6a9bd3d6d2974802dee2bd4fcb092782d3c316ae759a"
+  },
+  "device_access": false,
+  "profile_emitted": false,
+  "date": "2026-12-03",
+  "windows_execution": {
+    "controlled_folder_block": "The initial binary-output attempt in Documents was blocked",
+    "recovery": "Compile and run the C oracle in TEMP, capture stdout, then save the JSON report",
+    "recovery_exit_code": 0,
+    "defender_settings_changed": false
+  }
+}
