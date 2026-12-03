@@ -601,3 +601,58 @@ Qualcomm documenta que os 24 primeiros bytes iniciais serven para recoñecer o p
 Hai tamén catro coincidencias exactas entre exportacións PM855GUI en `BATTERY.PROVISION` e DTSI de Linux. En Alium (24 set. 2018), McNair/MLP (21 xan. 2019), Ascent (28 feb. 2019) e ATL (14 maio 2019) coinciden os 414 bytes do perfil. O DTSI leva os dous bytes finais a cero e o checksum coincide en cada par. A coincidencia McNair/MLP acredita a identidade dos bytes deses ficheiros. [Comparación UEFI/Linux con fontes e hashes](GEN4-UEFI-TRANSPORT-AUDIT.json).
 
 **Estado 1B**. O par Alium de xuño–agosto localiza tres zonas sensibles á revisión, con cambios en máis dunha variable. A busca en fontes públicas revisadas segue sen un mapa oficial de OCV nin un par co cambio de entrada illado. Para pechar o punto fan falta o ficheiro de caracterización base, dúas exportacións idénticas que demostren a repetibilidade e unha exportación coa mesma ferramenta e un único cambio OCV coñecido. Reservar unha segunda variación coñecida para verificar a posición e a escala. Todos estes ensaios son de ficheiros en PC.
+
+## Peche parcial do piloto offline (2026-12-03)
+
+### Telemetría e criterios de medida
+
+O [verificador](../../tools/audit_bn61_terminal_evidence.py) reproduce os 12 casos do piloto de novembro coa matriz histórica fixada por SHA-256. Engade 12 controis sintéticos para a incerteza dunha futura medida nos bornes. Os **24 resultados coincidiron co esperado**, e os 14 tests do piloto orixinal tamén pasaron. A execución repetida devolveu os mesmos bytes. Comprobouse o hash da foto local e que se rexeita un ficheiro co hash incorrecto.
+
+A repetición preserva os **4,498523 V** como lectura histórica do BMS, **48,523 mV** por riba dos **4,45 V impresos**. O estado do módulo na hora da captura segue indeterminado. O informe clasifica esa captura como alerta de telemetría, fóra da referencia limpa. O control da palabra 23 volveu dar **4,439948 V** e **4,489997 V** para 4440/4490 mV. A coincidencia comproba a conversión da referencia e deixa FFC efectivo e tensión física pendentes.
+
+| Evidencia para unha lectura física | Saída do control offline |
+|---|---|
+| O extremo superior do intervalo está no límite aplicable ou por debaixo | Dentro do límite para ese punto rexistrado |
+| O intervalo inclúe o límite e esténdese por riba | Indeterminado pola incerteza |
+| O extremo inferior do intervalo está por riba do límite | Por riba do límite para ese punto rexistrado |
+| Falta identidade, ficha aplicable, calibración ou incerteza válida | Expediente bloqueado ou incompleto |
+
+O intervalo é o valor medido máis e menos a incerteza expandida declarada polo laboratorio. Os valores dos doce controis son de exemplo. A saída real segue `STOP_NO_PROFILE_NO_CHARGE`.
+
+```text
+python tools/audit_bn61_terminal_evidence.py research/battery/BN61-TERMINAL-EVIDENCE-FIXTURE.json
+python tools/test_bn61_offline_pilot.py
+```
+
+[Entradas e fonte da etiqueta](BN61-TERMINAL-EVIDENCE-FIXTURE.json) · [Informe da execución local](BN61-TERMINAL-EVIDENCE-RUN.json). Co orixinal da foto local, o argumento opcional `--label-image` verifica o seu SHA-256. A saída reproducible sen a foto leva o campo de verificación local a `null`.
+
+| Artefacto | SHA-256 |
+|---|---|
+| Verificador | `68401ccf638c158e204ceef88acbd6a7972e237832e9cf6c4fdb8c23336b810c` |
+| Ficheiro de entradas | `a3946c0962e0266f8a264c16aee2ad83692e0823dac7a71c7aea8c1a61063911` |
+| Informe coa foto verificada | `f6df82916c2d6e47142dbc71ad512a83753292dd9abd858e9712f74ac859db4c` |
+| Saída sen foto (finais de liña LF) | `7e606de1c02f86697e6a86d1f7e1501ce1c98c1b082249dbebde34bd8d2d11f9` |
+
+### Documentación que pecha a medida física e a caracterización
+
+- **Fabricante.** Modelo interno da célula, revisión e lote do pack; ficha versionada que confirme límite de tensión, correntes e temperaturas permitidas, método de capacidade, pinout, NTC e ID. Un resumo UN 38.3 pode axudar a rastrexar a identidade mediante modelo, laboratorio e número de informe. [Manual de probas da UNECE](https://unece.org/transport/dangerous-goods/rev8-files).
+- **Laboratorio.** Medición inicial nos bornes por persoal cualificado, sen cargar, antes de preparar calquera proba de carga. Para verificar o resultado fan falta identificación da unidade e dos puntos medidos, data, estado da célula, temperatura, instrumento, calibración, incerteza expandida e o seu factor de cobertura. Só comparar con telemetría cando ambos rexistros estean emparellados en tempo e condicións.
+- **Curvas.** Ficheiros brutos de OCV–SOC e resposta dinámica por temperatura, con condicións e mostras identificadas. Para un Gen4 reproducible, conservar entradas, ferramenta e versión, PMIC aplicable, exportación completa, checksum e par de probas que cambie unha soa variable.
+
+A busca do modelo exacto nas fontes públicas revisadas segue sen localizar unha ficha técnica de célula nin un informe de ensaio XM-X3 BN61 que identifique o lote. O catálogo de `nohon.co` queda como evidencia comercial de afiliación pendente. A etiqueta achegada e os hashes xa están no rexistro.
+
+### Deduplicación das fontes UEFI
+
+O arquivo de Aloha para UMI e o de SwedMlite teñen o mesmo blob `0fa28eacc471caca7b58e0bfd3772ced89d30b83`. Os catro emparellamentos cos DTSI de Linux seguen verificados e engaden cero caracterizacións independentes a partir do espello. [Informe UEFI/Linux actualizado](GEN4-UEFI-TRANSPORT-AUDIT.json).
+
+### Paso 5 · Auditoría da compilación arquivada de Butterflies
+
+Recuperei e recalculei os SHA-256 do ZIP local `Butterflies-MIUI-HOS-15-11-5K-noroiSU-manager.zip` (`6d01b10695957e82ed628f13a4090579d7d6ded6c7ccab96ca068eac04c492f5`), do seu `Image` (`1707388dbf7108d9a9b68c2a28847c589a671579ea1367713447d356b8835480`) e das dúas DTBO. O rexistro gardado de alioth do 02/12 coincide coa cadea de versión e data de compilación do Image (`4.19.325-qti-kinoue64-g8ceb7724ea48`, 15/11). O estado actual e as imaxes aplicadas nese arranque seguen por confirmar.
+
+No FDT marcado como alioth da variante `5k/dtbo.img`, o cargador declara FV máxima de **4,46 V** e FV non-FFC de **4,45 V**. Os pares FV/FCC six-pin son **4,25 V/6,000 A**, **4,45 V/5,400 A** e **4,46 V/3,536 A**. O nodo do perfil contén **J3S Sun de 5000 mAh**, 416 bytes e limiar FFC do gauge de **4490 mV**. A variante principal do ZIP ten os mesmos valores inspeccionados nos nodos equivalentes. A táboa do cargador e o limiar do gauge pertencen a campos distintos e os 4,46 V superan o límite de 4,45 V impreso na NOHON.
+
+A implementación SMB5 de referencia procesa os pares como votos FV/FCC, con control de FFC por estado e condicións de carga. O getter Gen4 de referencia devolve un booleano para `FASTCHARGE_MODE`, polo que os `4440` históricos non identifican FFC efectivo. Os votos efectivos, o pinout físico do pack e a compilación exacta do `-6K` seguen abertos. O [informe do ZIP e dos blobs fonte](BN61-BUTTERFLIES-5K-ARCHIVE-AUDIT.json) recolle os nodos, os hashes e as diferenzas de procedencia das consultas. SHA-256 do informe `91b91feda216912c76219a5dcffe65fbc4deb0a1c4da8be0a98b57468da122b8`.
+
+### Excel mestre
+
+A comprobación das sesións de documento, das páxinas e espazos accesibles e das rutas locais do proxecto non deu acceso ao mestre da Biblioteca. A copia localizada é o snapshot de auditoría de novembro, con SHA-256 `cf143df3e52404e5ef72684c1a9404d23a6cc5a69972902e7a60376f7724290b`. A actualización agarda o acceso á copia canónica.
