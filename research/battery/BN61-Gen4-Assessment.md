@@ -546,7 +546,7 @@ O obxectivo é saber se se pode obter un perfil Gen4 defendible para a NOHON BN6
 
 | Orde | Que falta | Como averigualo | Que pecha o paso |
 |---|---|---|---|
-| 1A | Límite e tensión física do pack | Identificar fabricante, modelo, revisión e lote. Conseguir a ficha que especifique o límite e pedir ao laboratorio unha lectura calibrada nos bornes. Se o laboratorio reproduce unha condición de funcionamento dentro do límite confirmado, emparellar a medida física e a telemetría por hora, corrente e temperatura. | Informe con límite, instrumento, incerteza e condicións de medida. A captura histórica de 4,498523 V queda separada mentres se descoñeza o estado do módulo BMS anterior. |
+| 1A | Límite e tensión física do pack | A etiqueta do modelo comprado indica 4,45 V. Verificar a revisión e o lote da unidade, obter a ficha correspondente e pedir ao laboratorio unha lectura calibrada nos bornes. Se o laboratorio reproduce unha condición de funcionamento dentro do límite confirmado, emparellar a medida física e a telemetría por hora, corrente e temperatura. | Informe con límite, instrumento, incerteza e condicións de medida. A captura histórica de 4,498523 V queda separada mentres se descoñeza o estado do módulo BMS anterior. |
 | 1B | Unha referencia que permita illar unha curva | Buscar documentación de PM855GUI/PM8150GUI ou dúas exportacións do mesmo pack, coa mesma ferramenta e cun único cambio coñecido na curva. Fixar versión, fontes e hashes antes de comparar. Alium Jun15 serve para explorar con QG, mentres que MLP de datas próximas serve de contraste parcial. | Par controlado con cambio coñecido e rastrexable. |
 | 2 | Interpretación OCV e modelo dinámico Gen4 | Comparar as exportacións controladas por enderezo. Anotar posición, orde dos bytes, escala, coordenadas SOC e temperatura. Ensaiar nós non uniformes ou segmentos con bases locais cando haxa evidencia que permita acoutalos. Rastrexar o consumidor QG `BPIOCXVAR` para resolver o significado dos Z/Y ou obter a súa especificación. | A mesma regra reproduce outra exportación reservada e segue explicando que campos cambian e por que. Os residuos publícanse por SOC e temperatura. |
 | 3 | Curvas da BN61 exacta | Co límite do pack confirmado, obter do fabricante ou laboratorio OCV en repouso fronte a SOC e temperatura, capacidade, resposta a pulsos ou impedancia e curva NTC. Rexistrar tolerancias, condicións e mostras independentes. | Datos trazables do mesmo pack ou lote, suficientes para axustar e verificar por separado. As curvas M703 quedan como comparación. |
@@ -564,6 +564,24 @@ O [programa](../../tools/probe_gen4_ocv_tables.py) e o [resultado con hashes](GE
 | V2 | 114,2 mV | 115,4 mV | 390,4 mV |
 
 As táboas de valores absolutos e as de desprazamento respecto dunha base non superaron o filtro de forma en Alium. Os mellores incrementos de V1 tampouco superaron ese filtro en MLP. A selección conxunta exploratoria dá 104,0 mV (V1) e 114,8 mV (V2), usando ambas as referencias para escoller. Os controis de decodificación con secuencias coñecidas e a repetición do informe pasaron. O resultado descarta esta familia de táboas equidistantes como reconstrución precisa das curvas publicadas. Os erros pertencen ás hipóteses e referencias do ensaio. O erro do pack BN61 segue por medir.
+
+### Etiqueta NOHON XM-X3 BN61 (2026-12-03)
+
+O comprador identifica o modelo da imaxe como o que adquiriu. A imaxe mostra a variante NOHON `XM-X3`, modelo de batería `BN61`, marcada como `加強版` (versión reforzada).
+
+| Campo | Valor impreso |
+|---|---|
+| Tensión nominal (`标准电压`) | 3,87 V |
+| Límite de tensión de carga (`充电限制电压`) | 4,45 V |
+| Capacidade e enerxía asignadas (`额定容量`) | 5850 mAh / 22,6 Wh |
+| Capacidade e enerxía típicas (`典型容量`) | 6000 mAh / 23,2 Wh |
+| Norma e fabricante impresos | GB 31241-2014 · 深圳市诺希实业有限公司 (Shenzhen NOHON Industrial Co., Ltd.) |
+
+O catálogo comercial de `nohon.co` para Xiaomi X3 tamén publica 3,87 V, 4,45 V e 5850 mAh. A vinculación coa variante exacta e o lote segue pendente. [Ficha comercial](https://nohon.co/product/nohon-replacement-battery-for-xiaomi-x3/?v=d41d8cd98f00).
+
+**Procedencia.** Imaxe achegada polo comprador, PNG de 177145 bytes. SHA-256 `d811632301ea906138fdeb6d7cfaf1d8bb45f6da3270ef0ba23638f5460fed21`. A copia da imaxe queda no espazo de traballo local. O rexistro público conserva a transcrición e o hash. O lote e a revisión da unidade física quedan por comprobar.
+
+**Lectura histórica.** Os 4,498523 V reportados polo BMS están 48,523 mV por riba dos 4,45 V impresos. A diferenza compara telemetría e etiqueta. A tensión física nos bornes e o efecto do módulo BMS anterior seguen por verificar. Mantense pendente a ficha técnica da revisión adquirida e a medición calibrada antes de calquera proba de carga. Os 5850 mAh asignados e os 6000 mAh típicos son datos de etiqueta. A curva OCV–SOC e os parámetros de impedancia requiren a caracterización do pack.
 
 ### 1B · Revisión de exportacións Gen4 (2026-12-03)
 
