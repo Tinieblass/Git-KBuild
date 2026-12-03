@@ -1,0 +1,166 @@
+{
+  "schema": "BN61-terminal-evidence-replay-v1",
+  "original_fixture": {
+    "filename": "BN61-OFFLINE-PILOT-CASE-MATRIX-2026-11-08.json",
+    "sha256": "f0b6f9a29baae6f38b111dacc707bfa9f3692a8d2b7402f6a280d38c41539c65",
+    "repository_revision": "af6ba1816a3b556dc8567189896f4ac8851342c8"
+  },
+  "purchased_model_label": {
+    "brand": "NOHON",
+    "product": "XM-X3",
+    "pack_marking": "BN61",
+    "nominal_voltage_uV": 3870000,
+    "printed_charge_limit_uV": 4450000,
+    "rated_capacity_mAh": 5850,
+    "typical_capacity_mAh": 6000,
+    "image_sha256": "d811632301ea906138fdeb6d7cfaf1d8bb45f6da3270ef0ba23638f5460fed21",
+    "source": "User identifies product pictured as the model purchased; exact specimen lot not verified.",
+    "source_record": "https://github.com/Tinieblass/Git-KBuild/blob/af6ba1816a3b556dc8567189896f4ac8851342c8/research/battery/BN61-Gen4-Assessment.md#etiqueta-nohon-xm-x3-bn61-2026-12-03"
+  },
+  "terminal_controls_are_synthetic": true,
+  "terminal_controls": [
+    {
+      "id": "UPPER_BELOW_LIMIT",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": true,
+        "voltage_uV": 4448000,
+        "expanded_uncertainty_uV": 1000,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "AT_OR_BELOW_LIMIT_AT_RECORDED_POINT"
+    },
+    {
+      "id": "UPPER_EQUALS_LIMIT",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": true,
+        "voltage_uV": 4449000,
+        "expanded_uncertainty_uV": 1000,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "AT_OR_BELOW_LIMIT_AT_RECORDED_POINT"
+    },
+    {
+      "id": "INTERVAL_CROSSES_LIMIT",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": true,
+        "voltage_uV": 4450000,
+        "expanded_uncertainty_uV": 1000,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "INCONCLUSIVE_UNCERTAINTY_OVERLAPS_LIMIT"
+    },
+    {
+      "id": "LOWER_EQUALS_LIMIT",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": true,
+        "voltage_uV": 4451000,
+        "expanded_uncertainty_uV": 1000,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "INCONCLUSIVE_UNCERTAINTY_OVERLAPS_LIMIT"
+    },
+    {
+      "id": "LOWER_ABOVE_LIMIT",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": true,
+        "voltage_uV": 4451001,
+        "expanded_uncertainty_uV": 1000,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "ABOVE_LIMIT_AT_RECORDED_POINT"
+    },
+    {
+      "id": "UNCERTAINTY_MISSING",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": true,
+        "voltage_uV": 4448000,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "INVALID_TERMINAL_EVIDENCE"
+    },
+    {
+      "id": "UNCERTAINTY_ZERO",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": true,
+        "voltage_uV": 4448000,
+        "expanded_uncertainty_uV": 0,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "INVALID_TERMINAL_EVIDENCE"
+    },
+    {
+      "id": "UNCERTAINTY_WRONG_TYPE",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": true,
+        "voltage_uV": 4448000,
+        "expanded_uncertainty_uV": "1000",
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "INVALID_TERMINAL_EVIDENCE"
+    },
+    {
+      "id": "LABEL_ONLY",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": false,
+        "calibrated_terminal_reading": true,
+        "voltage_uV": 4448000,
+        "expanded_uncertainty_uV": 1000,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "BLOCKED_TERMINAL_EVIDENCE"
+    },
+    {
+      "id": "PACK_ID_UNVERIFIED",
+      "input": {
+        "exact_pack_matched": false,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": true,
+        "voltage_uV": 4448000,
+        "expanded_uncertainty_uV": 1000,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "BLOCKED_TERMINAL_EVIDENCE"
+    },
+    {
+      "id": "NOT_PHYSICAL_TERMINALS",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": false,
+        "voltage_uV": 4448000,
+        "expanded_uncertainty_uV": 1000,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "BLOCKED_TERMINAL_EVIDENCE"
+    },
+    {
+      "id": "ATTESTATION_WRONG_TYPE",
+      "input": {
+        "exact_pack_matched": true,
+        "pack_limit_authenticated": true,
+        "calibrated_terminal_reading": "true",
+        "voltage_uV": 4448000,
+        "expanded_uncertainty_uV": 1000,
+        "applicable_limit_uV": 4450000
+      },
+      "expected": "BLOCKED_TERMINAL_EVIDENCE"
+    }
+  ]
+}
