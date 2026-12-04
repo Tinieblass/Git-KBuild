@@ -656,3 +656,33 @@ A implementación SMB5 de referencia procesa os pares como votos FV/FCC, con con
 ### Excel mestre
 
 A comprobación das sesións de documento, das páxinas e espazos accesibles e das rutas locais do proxecto non deu acceso ao mestre da Biblioteca. A copia localizada é o snapshot de auditoría de novembro, con SHA-256 `cf143df3e52404e5ef72684c1a9404d23a6cc5a69972902e7a60376f7724290b`. A actualización agarda o acceso á copia canónica.
+
+## Butterflies Orchid (2026-12-04)
+
+### Identidade da compilación e cambios ligados á batería
+
+O propietario comunica que instalou a actualización. Localicei `butterflies-orchid_MIUI-HOS_01-12-5k.zip`, comprobado por CRC e SHA-256 `958e4a50c0705af12175aa4bfb9338400be12f739ce9fc27b8d5d625e5eab3d9`. O `Image` dá `549c13dae68c5c431265b8f4861fd739b10c4aad6943fa2654db2f3e61d62053` e anuncia `4.19.325-qti-kinoue64-g3d57993f58d2` do 01/12/2026. O sufijo resolve ao [commit Orchid de `lineage-mocca`](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/commit/3d57993f58d2f6901c82afd3ac6ad9038f66e113). O do ZIP do 15/11 resolve ao [commit anterior](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/commit/8ceb7724ea4848c56641fa75b349e7601c865873). Os identificadores ligan as fontes e os banners. A reprodución binaria completa e a asociación co arranque actual seguen pendentes.
+
+- **Arquivo.** Entre as entradas comúns só cambia o `Image`. Os dous DTBO, o DTB, o instalador e as ferramentas coinciden byte a byte. A copia anterior trae ademais un APK de xestor. A repetición do informe deu o mesmo SHA-256.
+- **Configuración de alioth.** O DTBO idéntico conserva o J3S Sun **5000 mAh**, six-pin, FV **4,45 V sen FFC** e **4,46 V máxima configurada**. O nodo J3S segue declarando **4490 mV** como limiar FFC do gauge. As cifras pertencen a campos distintos e os 4,46 V seguen por riba dos 4,45 V impresos na NOHON.
+- **Código.** Comprobáronse os blobs Git de **28 instantáneas de 14 rutas** dos dous commits. Doce rutas coinciden, incluídas SMB5, JEITA, o enum, o código sysfs e os DTSI inspeccionados. A diferenza en Gen4 libera a referencia do nodo ao saír por erro na lectura do Device Tree. A outra diferenza é a retirada de `CONFIG_NOMOUNT=y` deste defconfig. [Cambio Gen4](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/qpnp-fg-gen4.c#L6746).
+- **Telegram.** A consulta dos temas de [RezzAlioth](https://t.me/rezzalioth) quedou pendente de acceso. A atribución desta compilación baséase no ZIP local e no repositorio fonte do desenvolvedor.
+
+### Resolución do cruzamento dos atributos FFC
+
+`power_supply_show_property()` escolle o enum polo índice de `attr` na táboa. Os mesmos índices producen este mapa nas dúas compilacións auditadas. [Índice no lector](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/power_supply_sysfs.c#L142) · [Táboa sysfs](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/power_supply_sysfs.c#L667) · [Enum](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/include/linux/power_supply.h#L437) · [Getters Gen4](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/qpnp-fg-gen4.c#L5378).
+
+| Atributo en `bms` | Índice | Que devolve no código comprobado |
+|---|---:|---|
+| `fastcharge_mode` | 267 | `VBATT_FULL_VOL`, limiar normal en mV |
+| `vbatt_full_vol` | 276 | `FASTCHARGE_MODE`, indicador do gauge 0/1 |
+| `fcc_vbatt_full_vol` | 277 | `FFC_VBATT_FULL_VOL`, limiar FFC en mV coa grafía `fcc` |
+| `constant_charge_voltage` | 33 | Valor descodificado de `FG_SRAM_VBATT_FULL` |
+
+O par histórico `4440 / 1` é coherente con este cruzamento. A compilación e o módulo activos o 08/11 quedan por identificar. `battery/voltage_now` conserva o índice propio 12. SMB5 delega no BMS e Gen4 le a tensión do gauge cando hai batería presente. A permutación dos nomes FFC deixa aberta a explicación dos **4,498523 V** históricos. [Delegación SMB5](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/qpnp-smb5.c#L3096) · [Lectura Gen4](https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/qpnp-fg-gen4.c#L5248).
+
+O [verificador](../../tools/audit_power_supply_sysfs_order.py) comprobou 297 índices antes do primeiro bloque condicional, repetiu a saída byte a byte, superou o control sintético de ordenación e rexeitou unha táboa cunha entrada perdida. Reprodúcese descargando o header e o fonte sysfs fixados no [informe](BN61-BUTTERFLIES-ORCHID-AUDIT.json) e executando `python tools/audit_power_supply_sysfs_order.py power_supply.h power_supply_sysfs.c`. SHA-256 do informe `c7b1e64f935a1b175122bead301d308d4c38b9ec8e9ac86925352503c6ad0ee0`.
+
+### Comprobación práctica que queda dispoñible
+
+ADB no PC completou a consulta sen dispositivos e sen anuncios ADB sen fíos. A primeira mostra pode facerse só en lectura en Termux, co teléfono xa desconectado do cargador. `usb/online=0` xunto con `battery/status=Discharging` serve de control de contexto. Un dato ausente deixa a condición como indeterminada. Se o kernel coincide e se poden ler os atributos, esta mostra permite asociar o tipo de batería reportado e comprobar se as lecturas cadran coa táboa. A SRAM activa, os votos efectivos de carga e a tensión física requiren evidencia separada. Quedan pendentes o perfil real BN61, a ficha do lote e a medición calibrada antes de calquera proba de carga.
