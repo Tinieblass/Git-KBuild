@@ -1,0 +1,532 @@
+{
+  "date": "2026-12-04",
+  "archive_comparison": {
+    "scope": "Offline read-only static archive comparison; no phone access, extraction for execution, flashing or remote edits",
+    "new": {
+      "name": "butterflies-orchid_MIUI-HOS_01-12-5k.zip",
+      "bytes": 27712003,
+      "sha256": "958e4a50c0705af12175aa4bfb9338400be12f739ce9fc27b8d5d625e5eab3d9",
+      "members": {
+        "5k/dtb": {
+          "bytes": 1382811,
+          "sha256": "ccd3a6d76834423dbaebafc32333916a28e26bb142240f8d2bb96366dec5103d"
+        },
+        "5k/dtbo.img": {
+          "bytes": 5487353,
+          "sha256": "874738660aafd89065d0ed2922a801c05b2731b54124e1ab9e7fb0bd35664430"
+        },
+        "Image": {
+          "bytes": 47460360,
+          "sha256": "549c13dae68c5c431265b8f4861fd739b10c4aad6943fa2654db2f3e61d62053"
+        },
+        "META-INF/com/google/android/update-binary": {
+          "bytes": 19812,
+          "sha256": "98ef67e8532a1171515822acbe5e7a8d0cd66e92c17db1afac0f2591fa698ce8"
+        },
+        "META-INF/com/google/android/updater-script": {
+          "bytes": 115,
+          "sha256": "1963e1fffb3285dffc092e6875037fd0f8e1b8d303ca0bd74d82f1c5c92d06ac"
+        },
+        "anykernel.sh": {
+          "bytes": 1932,
+          "sha256": "f834a3a121d44b0860ce486f805cfb38b99ca853813ae3e913549de4a137a38f"
+        },
+        "dtb": {
+          "bytes": 1382811,
+          "sha256": "ccd3a6d76834423dbaebafc32333916a28e26bb142240f8d2bb96366dec5103d"
+        },
+        "dtbo.img": {
+          "bytes": 5489624,
+          "sha256": "41da5f450b4a063307134fa364f946a1d6fa08db9f3cd3898a928ca385021378"
+        },
+        "tools/ak3-core.sh": {
+          "bytes": 33442,
+          "sha256": "3cd91fe778ae8f2977ebd0f215b9bd44850dc33afb10c7814a7a1edfec7b6b5c"
+        },
+        "tools/busybox": {
+          "bytes": 1399484,
+          "sha256": "66436dc1e97d22886ed2d35bd69a9cb82bb0fdba4e4267c5184cee1d39a2f5f4"
+        },
+        "tools/magiskboot": {
+          "bytes": 616052,
+          "sha256": "b470cbb0ddc5e72f746f031fa9a31c39d3ba14c5f0dbfea891b0312357aebc10"
+        },
+        "tools/simpleperf": {
+          "bytes": 6377528,
+          "sha256": "11e303dbb7d3da2e8608b207a46e0e0d4f867ad85a40d95a29c105a5342ff082"
+        }
+      },
+      "zip_crc_check": "passed",
+      "kernel_banners_sanitized": [
+        {
+          "kernel_release": "4.19.325-qti-kinoue64-g3d57993f58d2",
+          "build_date": "Tue Dec 1 18:10:02 WIB 2026",
+          "compiler_label": "17.0.0 20261115 (Bleeding Edge"
+        }
+      ],
+      "installer_evidence": {
+        "device_names": [
+          "alioth",
+          "aliothin"
+        ],
+        "filename_5k_selector": true,
+        "copies_five_k_dtb": true,
+        "copies_five_k_dtbo": true,
+        "no_execution_performed": true
+      }
+    },
+    "previous": {
+      "name": "Butterflies-MIUI-HOS-15-11-5K-noroiSU-manager.zip",
+      "bytes": 36746305,
+      "sha256": "6d01b10695957e82ed628f13a4090579d7d6ded6c7ccab96ca068eac04c492f5",
+      "members": {
+        "5k/dtb": {
+          "bytes": 1382811,
+          "sha256": "ccd3a6d76834423dbaebafc32333916a28e26bb142240f8d2bb96366dec5103d"
+        },
+        "5k/dtbo.img": {
+          "bytes": 5487353,
+          "sha256": "874738660aafd89065d0ed2922a801c05b2731b54124e1ab9e7fb0bd35664430"
+        },
+        "Image": {
+          "bytes": 47458312,
+          "sha256": "1707388dbf7108d9a9b68c2a28847c589a671579ea1367713447d356b8835480"
+        },
+        "META-INF/com/google/android/update-binary": {
+          "bytes": 19812,
+          "sha256": "98ef67e8532a1171515822acbe5e7a8d0cd66e92c17db1afac0f2591fa698ce8"
+        },
+        "META-INF/com/google/android/updater-script": {
+          "bytes": 115,
+          "sha256": "1963e1fffb3285dffc092e6875037fd0f8e1b8d303ca0bd74d82f1c5c92d06ac"
+        },
+        "anykernel.sh": {
+          "bytes": 1932,
+          "sha256": "f834a3a121d44b0860ce486f805cfb38b99ca853813ae3e913549de4a137a38f"
+        },
+        "dtb": {
+          "bytes": 1382811,
+          "sha256": "ccd3a6d76834423dbaebafc32333916a28e26bb142240f8d2bb96366dec5103d"
+        },
+        "dtbo.img": {
+          "bytes": 5489624,
+          "sha256": "41da5f450b4a063307134fa364f946a1d6fa08db9f3cd3898a928ca385021378"
+        },
+        "tools/ak3-core.sh": {
+          "bytes": 33442,
+          "sha256": "3cd91fe778ae8f2977ebd0f215b9bd44850dc33afb10c7814a7a1edfec7b6b5c"
+        },
+        "tools/busybox": {
+          "bytes": 1399484,
+          "sha256": "66436dc1e97d22886ed2d35bd69a9cb82bb0fdba4e4267c5184cee1d39a2f5f4"
+        },
+        "tools/magiskboot": {
+          "bytes": 616052,
+          "sha256": "b470cbb0ddc5e72f746f031fa9a31c39d3ba14c5f0dbfea891b0312357aebc10"
+        },
+        "tools/simpleperf": {
+          "bytes": 6377528,
+          "sha256": "11e303dbb7d3da2e8608b207a46e0e0d4f867ad85a40d95a29c105a5342ff082"
+        },
+        "noroiSU_2026.11.26_33878-release.apk": {
+          "bytes": 10128839,
+          "sha256": "44ccbba1af441a9ec7909929fee260548f936f8aecd28d8fd7b2775b1f4f33ff"
+        }
+      },
+      "zip_crc_check": "passed",
+      "kernel_banners_sanitized": [
+        {
+          "kernel_release": "4.19.325-qti-kinoue64-g8ceb7724ea48",
+          "build_date": "Sun Nov 15 21:10:40 WIB 2026",
+          "compiler_label": "17.0.0 20261115 (Bleeding Edge"
+        }
+      ],
+      "installer_evidence": {
+        "device_names": [
+          "alioth",
+          "aliothin"
+        ],
+        "filename_5k_selector": true,
+        "copies_five_k_dtb": true,
+        "copies_five_k_dtbo": true,
+        "no_execution_performed": true
+      }
+    },
+    "member_diff": {
+      "changed": [
+        "Image"
+      ],
+      "identical": [
+        "5k/dtb",
+        "5k/dtbo.img",
+        "META-INF/com/google/android/update-binary",
+        "META-INF/com/google/android/updater-script",
+        "anykernel.sh",
+        "dtb",
+        "dtbo.img",
+        "tools/ak3-core.sh",
+        "tools/busybox",
+        "tools/magiskboot",
+        "tools/simpleperf"
+      ],
+      "only_new": [],
+      "only_previous": [
+        "noroiSU_2026.11.26_33878-release.apk"
+      ]
+    },
+    "previous_static_audit": {
+      "name": "step5-compact.json",
+      "sha256": "91b91feda216912c76219a5dcffe65fbc4deb0a1c4da8be0a98b57468da122b8"
+    },
+    "alioth_overlay_evidence": {
+      "entry": "5k/dtbo.img",
+      "fdt_offset": 416,
+      "fdt_size": 454811,
+      "selection_basis": "FDT contains alioth marker; bootloader application and resulting live device tree not observed",
+      "charger_node": "/fragment@7/__overlay__/qcom,pm8150b@2/qcom,qpnp-smb5",
+      "fv_max_uv": 4460000,
+      "non_ffc_fv_max_uv": 4450000,
+      "six_pin_step_vf_uv_fcc_ua": [
+        [
+          4250000,
+          6000000
+        ],
+        [
+          4450000,
+          5400000
+        ],
+        [
+          4460000,
+          3536000
+        ]
+      ],
+      "six_pin_step_enabled": true,
+      "support_ffc": true,
+      "software_jeita_enabled": true,
+      "cool_threshold_decic": 150,
+      "warm_threshold_decic": 480,
+      "battery_node": "/fragment@127/__overlay__/qcom,battery-data/qcom,4599811_xiaomi_j3ssun_5000mah_averaged_masterslave_may28th2020",
+      "battery_type": "j3ssun_5000mah",
+      "six_pin_battery": true,
+      "ffc_cc_cv_threshold_mv": 4490,
+      "profile_length": 416,
+      "profile_sha256": "433cf6279d867be89b08ddb10a7fff0460c42c944cd253f702733033eef603dd",
+      "normal_dtbo_comparison": "Same listed charger and J3S profile properties in alioth-marked FDT of normal dtbo.img; whole images differ"
+    },
+    "overlay_provenance": "Listed properties inherited from previously parsed exact byte-identical 5k/dtbo.img, not from assumptions about model name",
+    "live_evidence_missing": [
+      "No current independently observed uname/build fingerprint for new kernel",
+      "No matching complete live kernel image hash",
+      "No current flashed DTBO hash or bootloader-selected overlay/live device tree",
+      "No current selected FG battery type/profile payload hash",
+      "No current FFC boolean, effective FV/FCC/ICL votes or JEITA state",
+      "No calibrated physical cell-voltage validation"
+    ],
+    "interpretation": "New Image differs; shared DTB/DTBO and installer members are unchanged when confirmed by hashes. Artifact presence and user-reported installation do not independently establish current live state. This is a 5K package and does not provide a BN61 Gen4 6K characterization."
+  },
+  "archive_repeat_sha256": "c79f12dcaa4c138b9a42c9fbc09ae8dc2dbd5cc6b48e48fe52c97a22f90ed2ce",
+  "kernel_source": {
+    "repository": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250",
+    "note": "The release suffixes in the two local Image banners resolve exactly to the two Git commits. This associates build source identifiers; it does not prove a reproducible binary build.",
+    "old_commit": "8ceb7724ea4848c56641fa75b349e7601c865873",
+    "new_commit": "3d57993f58d2f6901c82afd3ac6ad9038f66e113",
+    "new_branch_observed": "lineage-mocca",
+    "compare_status": "diverged",
+    "merge_base": "3fcb7aa3e71b25a6bc096ab6d6609ee716f59403",
+    "comparison_method": "Fetched both point snapshots for each relevant path and recomputed Git blob IDs on returned UTF-8 bytes. The file set is targeted, not a full kernel comparison.",
+    "paths_checked": 14,
+    "verified_source_snapshots": 28,
+    "bytes_identical_paths": 12,
+    "paths": [
+      {
+        "path": "drivers/power/supply/qcom/qpnp-fg-gen4.c",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/drivers/power/supply/qcom/qpnp-fg-gen4.c",
+            "git_blob": "ea5f0073f1dc8ccf9ba04d5a95804ffacb13c40c",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/qpnp-fg-gen4.c",
+            "git_blob": "645348122d87aa2325606cd7fe4c29ba7607a2a6",
+            "verified": true
+          }
+        ],
+        "identical_bytes": false
+      },
+      {
+        "path": "drivers/power/supply/qcom/qpnp-smb5.c",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/drivers/power/supply/qcom/qpnp-smb5.c",
+            "git_blob": "3a5413dcd5c8b5168cdba7883e9dfa95a16834c4",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/qpnp-smb5.c",
+            "git_blob": "3a5413dcd5c8b5168cdba7883e9dfa95a16834c4",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "drivers/power/supply/qcom/smb5-lib.c",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/drivers/power/supply/qcom/smb5-lib.c",
+            "git_blob": "286db97a8d914cb50b2faa0a132c872fc8034c37",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/smb5-lib.c",
+            "git_blob": "286db97a8d914cb50b2faa0a132c872fc8034c37",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "drivers/power/supply/qcom/smb5-lib.h",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/drivers/power/supply/qcom/smb5-lib.h",
+            "git_blob": "bfa2203b1f827b7b80feb60150f845ba95ba2623",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/smb5-lib.h",
+            "git_blob": "bfa2203b1f827b7b80feb60150f845ba95ba2623",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "drivers/power/supply/qcom/step-chg-jeita.c",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/drivers/power/supply/qcom/step-chg-jeita.c",
+            "git_blob": "baaa39c1008b36ee619c944c9dd4296d67d3c5e4",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/step-chg-jeita.c",
+            "git_blob": "baaa39c1008b36ee619c944c9dd4296d67d3c5e4",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "drivers/power/supply/power_supply_sysfs.c",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/drivers/power/supply/power_supply_sysfs.c",
+            "git_blob": "a56d42382191abf90ba665f550e46971b988b844",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/power_supply_sysfs.c",
+            "git_blob": "a56d42382191abf90ba665f550e46971b988b844",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "arch/arm64/boot/dts/vendor/qcom/alioth-sm8250.dtsi",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/arch/arm64/boot/dts/vendor/qcom/alioth-sm8250.dtsi",
+            "git_blob": "f3433ffd1db1195792d1915033e55ceb064f62f9",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/arch/arm64/boot/dts/vendor/qcom/alioth-sm8250.dtsi",
+            "git_blob": "f3433ffd1db1195792d1915033e55ceb064f62f9",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-alioth-sun-5000mah.dtsi",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-alioth-sun-5000mah.dtsi",
+            "git_blob": "d95cfc436fd4667d106bd03de6150bf3faf5ca57",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/arch/arm64/boot/dts/vendor/qcom/fg-gen4-batterydata-alioth-sun-5000mah.dtsi",
+            "git_blob": "d95cfc436fd4667d106bd03de6150bf3faf5ca57",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "arch/arm64/configs/vendor/alioth_defconfig",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/arch/arm64/configs/vendor/alioth_defconfig",
+            "git_blob": "4895272a49181f26927518a27fe8011135eb3f04",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/arch/arm64/configs/vendor/alioth_defconfig",
+            "git_blob": "e31aa7cfbd83fa81fc7bb5e596875b79e609e94c",
+            "verified": true
+          }
+        ],
+        "identical_bytes": false
+      },
+      {
+        "path": "include/linux/power_supply.h",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/include/linux/power_supply.h",
+            "git_blob": "00d8aa9f561e54c9cdb24e1875daf638cbbabfc5",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/include/linux/power_supply.h",
+            "git_blob": "00d8aa9f561e54c9cdb24e1875daf638cbbabfc5",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "drivers/power/supply/qcom/fg-util.c",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/drivers/power/supply/qcom/fg-util.c",
+            "git_blob": "6a0a640e45984639e402f08e6390129bdd98ecf5",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/fg-util.c",
+            "git_blob": "6a0a640e45984639e402f08e6390129bdd98ecf5",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "drivers/power/supply/qcom/fg-reg.h",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/drivers/power/supply/qcom/fg-reg.h",
+            "git_blob": "eb5cf1b14ee0eb9b5d2661aa348199303d7b2e34",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/fg-reg.h",
+            "git_blob": "eb5cf1b14ee0eb9b5d2661aa348199303d7b2e34",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "drivers/power/supply/qcom/pmic-voter.c",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/drivers/power/supply/qcom/pmic-voter.c",
+            "git_blob": "6b3aa608e6d6698369b3c17288369335ff871998",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/drivers/power/supply/qcom/pmic-voter.c",
+            "git_blob": "6b3aa608e6d6698369b3c17288369335ff871998",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      },
+      {
+        "path": "arch/arm64/boot/dts/vendor/qcom/alioth-sm8250-overlay.dts",
+        "version_records": [
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/8ceb7724ea4848c56641fa75b349e7601c865873/arch/arm64/boot/dts/vendor/qcom/alioth-sm8250-overlay.dts",
+            "git_blob": "ebe07641c50c520f363a33794ab089debbff985a",
+            "verified": true
+          },
+          {
+            "pinned_url": "https://github.com/rezadinosaurus/android_kernel_qcom_sm8250/blob/3d57993f58d2f6901c82afd3ac6ad9038f66e113/arch/arm64/boot/dts/vendor/qcom/alioth-sm8250-overlay.dts",
+            "git_blob": "ebe07641c50c520f363a33794ab089debbff985a",
+            "verified": true
+          }
+        ],
+        "identical_bytes": true
+      }
+    ],
+    "changes": {
+      "qpnp-fg-gen4.c": "Only fg_gen4_parse_child_nodes_dt error returns changed; the new out path drops the child-node reference with of_node_put. Profile selection, voltage getters and FFC thresholds in this file are unchanged.",
+      "vendor/alioth_defconfig": "Compared as complete files. The only change is removal of CONFIG_NOMOUNT=y. This describes the source defconfig and does not determine loaded modules on the handset."
+    }
+  },
+  "sysfs_ordinal_audit": {
+    "enum_header": {
+      "filename": "power_supply.h",
+      "git_blob": "00d8aa9f561e54c9cdb24e1875daf638cbbabfc5",
+      "sha256": "6b9da8e7e8e4cf5261acccbb64cde5b38be9756c26a5158e9df566113bac6895"
+    },
+    "mapping": {
+      "constant_charge_voltage": {
+        "index": 33,
+        "property": "POWER_SUPPLY_PROP_CONSTANT_CHARGE_VOLTAGE"
+      },
+      "fastcharge_mode": {
+        "index": 267,
+        "property": "POWER_SUPPLY_PROP_VBATT_FULL_VOL"
+      },
+      "fcc_vbatt_full_vol": {
+        "index": 277,
+        "property": "POWER_SUPPLY_PROP_FFC_VBATT_FULL_VOL"
+      },
+      "online": {
+        "index": 4,
+        "property": "POWER_SUPPLY_PROP_ONLINE"
+      },
+      "status": {
+        "index": 0,
+        "property": "POWER_SUPPLY_PROP_STATUS"
+      },
+      "vbatt_full_vol": {
+        "index": 276,
+        "property": "POWER_SUPPLY_PROP_FASTCHARGE_MODE"
+      },
+      "voltage_now": {
+        "index": 12,
+        "property": "POWER_SUPPLY_PROP_VOLTAGE_NOW"
+      }
+    },
+    "sysfs_source": {
+      "filename": "power_supply_sysfs.c",
+      "git_blob": "a56d42382191abf90ba665f550e46971b988b844",
+      "sha256": "d39af66acb305cd6c0d3eec5450683024490e1a750db8973f90adddbdfb40acc"
+    },
+    "unconditional_slots_checked": 297,
+    "verification": {
+      "missing_slot_rejected": true,
+      "same_stdout_twice": true,
+      "script_sha256": "0d1e4599b4dd5253ca8c73cba6b61372136d528a359e8f060beb2bbff9bb1637",
+      "stdout_sha256_LF": "53a260b1988b8b957d08b64c1d13d31c826682dd3dfdb32734509b9dcb745121",
+      "synthetic_name_swap_control_passed": true
+    }
+  },
+  "sysfs_meaning": {
+    "fastcharge_mode": "Normal FG full-voltage threshold, in mV.",
+    "vbatt_full_vol": "FG fast-charge-mode enabled flag (0/1).",
+    "fcc_vbatt_full_vol": "FFC FG full-voltage threshold, in mV; 'fcc' is the exact sysfs spelling.",
+    "constant_charge_voltage": "Decoded FG_SRAM_VBATT_FULL, a separate gauge value.",
+    "battery/voltage_now": "SMB5 forwards POWER_SUPPLY_PROP_VOLTAGE_NOW to BMS; when a battery is present the FG getter reads fg_get_battery_voltage."
+  },
+  "historical_inference": "The 4,440 / 1 values from the Nov 8 transcript are consistent with this permutation. The exact runtime source and module state for that capture remain unverified. The permutation does not change the separate voltage_now path and cannot establish the historical physical cell voltage.",
+  "live_status": "User reports installing the update. ADB host daemon started but its device list was empty. No current kernel release, DTBO, selected battery profile or live charge state was independently acquired.",
+  "telegram": "Public RezzAlioth topics not retrieved; developer repository and local ZIP supplied the source and build evidence. Firefox computer use did not support browser URL policy enforcement.",
+  "physical_validation": "Pending calibrated terminal measurement and authenticated exact-pack specification before any charge pilot."
+}
